@@ -169,6 +169,20 @@ MD5sum: 41dbb753f9d4fbd969a36fa8b87586c4
 SHA1: b0e179cda0ac6982754a4ac893a99289baffe268
 SHA256: 4bd935b02428fcba55be8db21d3dc851640a26efaabc8d9d2c323c23998d74df
 
+Package: go-musicfox
+Architecture: aarch64
+Installed-Size: 38996
+Maintainer: @anhoder
+Version: 5.3.2-1
+Homepage: https://github.com/go-musicfox/go-musicfox
+Depends: libc++, libflac, libvorbis
+Description: A netease music player in terminal.
+Filename: ./go-musicfox_5.3.2-1_aarch64.deb
+Size: 9538596
+MD5sum: 0ad0957941fc69b494314e01be0f71ab
+SHA1: 01d27593360dbfb0c168ecd098e30d301babae8f
+SHA256: d7a761e6f032a8406d92e141b02b89494810b87eb30c3bb04c4c8bf180965a23
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67216
