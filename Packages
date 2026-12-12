@@ -26,6 +26,19 @@ MD5sum: e01666b1e4b2cc551e2fa326ce9f0e37
 SHA1: f7b49eacf47bd36a2223b797a91fee7b7cb4f6af
 SHA256: 18331df2110d7fa2cdb46d8516eb68218b8cc641c8824582ca9c28764c0821df
 
+Package: biome2
+Architecture: aarch64
+Installed-Size: 102968
+Maintainer: @termux
+Version: 2.6.10-1
+Homepage: https://biomejs.dev/
+Description: A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP
+Filename: ./biome2_2.6.10-1_aarch64.deb
+Size: 19065616
+MD5sum: 4a69030bef3f7db25a16b8a16b58c07e
+SHA1: cfa59296b290172debbc61b7ccff8fd15a206c1d
+SHA256: 758ef2f24a73a2f6b211081e6d417e90e4475fc531f651339122c7ddcf733bce
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92152
