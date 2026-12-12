@@ -251,6 +251,34 @@ MD5sum: 212b00f11d908ebf3575d03f8af0603b
 SHA1: e4e1eed9b646060e2086ae9b3b17900affd4691e
 SHA256: 38585a8ce2ceeb262468d2c78265da5e6fa23f66cca8aeb0ac3136139e8ecfea
 
+Package: libcdr-static
+Architecture: aarch64
+Installed-Size: 2636
+Maintainer: @termux
+Version: 0.1.11-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
+Depends: libcdr (= 0.1.11-1)
+Description: Static libraries for libcdr
+Filename: ./libcdr-static_0.1.11-1_aarch64.deb
+Size: 455240
+MD5sum: f7372cbd14217d772dbf34a6033e0497
+SHA1: 2e146fa6c93939f54bbd6c1a0d3f3822c9c7c979
+SHA256: 16bba646edee8a7aec7fd7e1f9edaf70252c8d57ec522bf81982b96aaf3a1183
+
+Package: libcdr
+Architecture: aarch64
+Installed-Size: 992
+Maintainer: @termux
+Version: 0.1.11-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libcdr
+Depends: libicu, librevenge, libxml2, littlecms, zlib
+Description: CorelDraw file format importer library for LibreOffice
+Filename: ./libcdr_0.1.11-1_aarch64.deb
+Size: 343920
+MD5sum: c3ef2f49cda27e7e415d41aa0bf647bf
+SHA1: ff98c08a9035d05f0244667431f794e79ea83d61
+SHA256: ff4da84b1dcaca5c5c37c11fcb733648c62786f516075ef43e67679cfad15980
+
 Package: libglvnd-dev
 Architecture: all
 Installed-Size: 2348
