@@ -80,6 +80,39 @@ MD5sum: b156a6f2a0ab58a4f40eff20a038f67c
 SHA1: f8c886b3d3c4c3cc6bea7942c6466169add6ea02
 SHA256: f3f39260215d23db9009d1b5f3d73352c786717aee57a5f7883ea40e58454601
 
+Package: libglvnd-dev
+Architecture: all
+Installed-Size: 2348
+Maintainer: @termux
+Version: 1.7.1-1
+Homepage: https://gitlab.freedesktop.org/glvnd/libglvnd
+Breaks: mesa (<< 22.3.3-2), mesa-dev (<< 22.3.3-2), ndk-sysroot (<< 25b-3)
+Replaces: mesa (<< 22.3.3-2), mesa-dev (<< 22.3.3-2), ndk-sysroot (<< 25b-3)
+Description: GLVND's OpenGL headers
+Filename: ./libglvnd-dev_1.7.1-1_all.deb
+Size: 151712
+MD5sum: 61a606896668e2459d483e955eb6b422
+SHA1: 037629555e9e9c1a8b3fb6d3fed6fe262ba3bba7
+SHA256: 2f0efb75bdddfe8a3885c18089855d3bb640c40666e96ca149990be396b8506b
+
+Package: libglvnd
+Architecture: aarch64
+Installed-Size: 3244
+Maintainer: @termux
+Version: 1.7.1-1
+Homepage: https://gitlab.freedesktop.org/glvnd/libglvnd
+Breaks: mesa (<< 22.3.3-2)
+Depends: libc++, libx11, libxext
+Conflicts: libmesa, mesa (<< 22.3.3-2), ndk-sysroot (<= 25b)
+Recommends: mesa
+Replaces: libmesa, mesa (<< 22.3.3-2)
+Description: The GL Vendor-Neutral Dispatch library
+Filename: ./libglvnd_1.7.1-1_aarch64.deb
+Size: 172944
+MD5sum: b298689b1dbf42d74bd0a8df57ea13c6
+SHA1: 7b3932f48b791c2e847c3d37e91fc5d7c213218e
+SHA256: 426649280a8c6b7eea0ff8afc44ea6a4c654c7b31fc5ea9ba37fd49671c72b0d
+
 Package: lux-cli
 Architecture: aarch64
 Installed-Size: 27416
