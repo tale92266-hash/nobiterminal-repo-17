@@ -580,6 +580,19 @@ MD5sum: 52f4f78862142ac0ba920c2ff0f34f65
 SHA1: 2deffc3b0ed757abbc22c235b8e5490d97168284
 SHA256: 34a10031ee254ed7bb05223ae9203d63f6a872384e982e42a03ffbf99fafed24
 
+Package: uv
+Architecture: aarch64
+Installed-Size: 35988
+Maintainer: @termux
+Version: 0.13.15-1
+Homepage: https://docs.astral.sh/uv/
+Description: An extremely fast Python package installer and resolver, written in Rust.
+Filename: ./uv_0.13.15-1_aarch64.deb
+Size: 10988744
+MD5sum: dc8b5a16902584ec2c0290a522827fe7
+SHA1: 25af3fa8aabe5fd1143f7abc68bca88177d12463
+SHA256: fe465a3dacb9b8e7717ed3db46fdc6b44fc51cac9ad10627893b231546d6470d
+
 Package: vale
 Architecture: aarch64
 Installed-Size: 34952
