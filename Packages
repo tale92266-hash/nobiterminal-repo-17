@@ -26,6 +26,21 @@ MD5sum: e01666b1e4b2cc551e2fa326ce9f0e37
 SHA1: f7b49eacf47bd36a2223b797a91fee7b7cb4f6af
 SHA256: 18331df2110d7fa2cdb46d8516eb68218b8cc641c8824582ca9c28764c0821df
 
+Package: bazel
+Architecture: aarch64
+Installed-Size: 85532
+Maintainer: @termux
+Version: 9.3.3-1
+Homepage: https://bazel.build/
+Breaks: openjdk-17
+Depends: ca-certificates, libarchive, openjdk-21, patch, unzip, zip
+Description: Correct, reproducible, and fast builds for everyone
+Filename: ./bazel_9.3.3-1_aarch64.deb
+Size: 36909688
+MD5sum: a0ad3ea13fbe9e5df488e0c8dd5b0044
+SHA1: 6022a4b2f7442826120ec7162114bdb2e6a61019
+SHA256: 2aec705e790a3076739020b3e8cbaa9b8768dcada61a5b89e5e7621c68975325
+
 Package: biome2
 Architecture: aarch64
 Installed-Size: 102968
