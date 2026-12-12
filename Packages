@@ -528,6 +528,20 @@ MD5sum: 7e1bb4e3ccb7a933a51ed53451659229
 SHA1: eec896f780c67d4f2c79be52fe9a35f2eaf19fd3
 SHA256: 84c910977821a83da62331ff71b48aac05dddd84553fb0ec2fedd9bf96cc85b8
 
+Package: pandoc
+Architecture: aarch64
+Installed-Size: 270548
+Maintainer: Aditya Alok <alok@termux.dev>
+Version: 3.14-1
+Homepage: https://pandoc.org/
+Depends: libffi, libiconv, libgmp, lua54, zlib, libandroid-posix-semaphore, libandroid-utimes
+Description: Universal markup converter
+Filename: ./pandoc_3.14-1_aarch64.deb
+Size: 30683284
+MD5sum: ba8478558a9d5071c7fe82c67f412b6d
+SHA1: b3379aedc7e539e863dd9081a0bedd2ad8cf89cf
+SHA256: fc94cf4902ca2d32b7e3edda8c8fa49be00d10db9de0590b3ca8f3be31848b82
+
 Package: python-msal
 Architecture: all
 Installed-Size: 588
