@@ -197,6 +197,20 @@ MD5sum: 0ad0957941fc69b494314e01be0f71ab
 SHA1: 01d27593360dbfb0c168ecd098e30d301babae8f
 SHA256: d7a761e6f032a8406d92e141b02b89494810b87eb30c3bb04c4c8bf180965a23
 
+Package: hledger-ui
+Architecture: aarch64
+Installed-Size: 60796
+Maintainer: Andriy Mykhaylyk <erp.lsf@gmail.com>
+Version: 2.0-1
+Homepage: https://hledger.org/
+Depends: libandroid-posix-semaphore, libandroid-utimes, libffi, libiconv, libgmp, zlib, ncurses, asciinema
+Description: hledger-ui - terminal interface (TUI) for hledger, a robust, friendly plain text accounting app.
+Filename: ./hledger-ui_2.0-1_aarch64.deb
+Size: 7542056
+MD5sum: 51613dce8c7389ad0efeb54aa0f835d2
+SHA1: 647f81aab477a759cab35b88c5fd0f6aa4f29809
+SHA256: 82681eb1d4b1532331f4e65fb4d59c8b4d2de6baeb473125afae813fd747a719
+
 Package: hledger
 Architecture: aarch64
 Installed-Size: 79152
