@@ -12,6 +12,20 @@ MD5sum: 63c9e6fcc4762cd127b3d6b4d0c80984
 SHA1: be719c2ce3022680ea4d21f58575dbeee99aad31
 SHA256: b0a7f109e4d0c4aa9f9b0ab4829abc4a920a226e6c64f78ec9e0f3304ba93d02
 
+Package: atuin
+Architecture: aarch64
+Installed-Size: 61820
+Maintainer: @termux
+Version: 18.28.0-1
+Homepage: https://atuin.sh/
+Depends: openssl
+Description: Magical shell history
+Filename: ./atuin_18.28.0-1_aarch64.deb
+Size: 15561332
+MD5sum: e01666b1e4b2cc551e2fa326ce9f0e37
+SHA1: f7b49eacf47bd36a2223b797a91fee7b7cb4f6af
+SHA256: 18331df2110d7fa2cdb46d8516eb68218b8cc641c8824582ca9c28764c0821df
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92152
