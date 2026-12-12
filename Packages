@@ -244,6 +244,22 @@ MD5sum: b9369f636ac9056e55a58bff1d682de3
 SHA1: e986790ed37c395b9324f679b0d00786a4d8f81e
 SHA256: df103672baaf473d449b55320e3ceac26b1a445b7a2e657f9828e7164582387a
 
+Package: openal-soft
+Architecture: aarch64
+Installed-Size: 2488
+Maintainer: @termux
+Version: 1.25.2-4
+Homepage: https://openal-soft.org/
+Breaks: openal-soft-dev
+Depends: libc++
+Replaces: openal-soft-dev
+Description: Software implementation of the OpenAL API
+Filename: ./openal-soft_1.25.2-4_aarch64.deb
+Size: 666772
+MD5sum: 7e1bb4e3ccb7a933a51ed53451659229
+SHA1: eec896f780c67d4f2c79be52fe9a35f2eaf19fd3
+SHA256: 84c910977821a83da62331ff71b48aac05dddd84553fb0ec2fedd9bf96cc85b8
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16760
