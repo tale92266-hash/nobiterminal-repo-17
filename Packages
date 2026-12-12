@@ -325,6 +325,20 @@ MD5sum: e9ee371d69e8f7293d65b19e86096cd3
 SHA1: 2e11251748ce680d1f7f41eb147d4b03099993a5
 SHA256: 2deb348b2e0cb9872cfda6057ae272bc8f54e7988784c8b4b70bad6a3761dacf
 
+Package: nchat
+Architecture: aarch64
+Installed-Size: 53344
+Maintainer: @termux
+Version: 5.21.36-1
+Homepage: https://github.com/d99kris/nchat
+Depends: file, libandroid-execinfo, libandroid-glob, libandroid-wordexp, libpng, libsqlite, ncurses, openssl, zlib
+Description: TUI for Telegram and WhatsApp
+Filename: ./nchat_5.21.36-1_aarch64.deb
+Size: 11835712
+MD5sum: 0b31d2da963fdf08d199466ac23c5e87
+SHA1: 288c7b55bf236a6d3d6eff074e1b3019463c0897
+SHA256: ff2c64259a53d6c6a6d8aab69fdedc6460cbf8e7914cdeadd6088c6e9a1c0249
+
 Package: neovim-nightly
 Architecture: aarch64
 Installed-Size: 34008
