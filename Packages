@@ -1,3 +1,17 @@
+Package: alembic
+Architecture: aarch64
+Installed-Size: 3756
+Maintainer: @termux
+Version: 1.8.13-1
+Homepage: https://www.alembic.io
+Depends: imath, libc++
+Description: A framework for sharing scene data that includes a C++ lib, a file format and client plugin
+Filename: ./alembic_1.8.13-1_aarch64.deb
+Size: 591816
+MD5sum: 63c9e6fcc4762cd127b3d6b4d0c80984
+SHA1: be719c2ce3022680ea4d21f58575dbeee99aad31
+SHA256: b0a7f109e4d0c4aa9f9b0ab4829abc4a920a226e6c64f78ec9e0f3304ba93d02
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92152
