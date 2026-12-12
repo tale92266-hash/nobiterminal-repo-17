@@ -1,3 +1,18 @@
+Package: clvk
+Architecture: aarch64
+Installed-Size: 92152
+Maintainer: @termux
+Version: 0.0.20261207.172423-1
+Homepage: https://github.com/kpet/clvk
+Depends: libc++, vulkan-loader
+Recommends: ocl-icd
+Description: Experimental implementation of OpenCL on Vulkan
+Filename: ./clvk_0.0.20261207.172423-1_aarch64.deb
+Size: 22200272
+MD5sum: ba493b4731d0b4458833855f981741b9
+SHA1: f6040f444be1451e6477e9c57167e4fde5d065ac
+SHA256: 0dec7a29de251926e8247fd23e3d2f0292dd1fbf7a544070dcc09ff86b5d7abd
+
 Package: dasel
 Architecture: aarch64
 Installed-Size: 12788
