@@ -68,6 +68,34 @@ MD5sum: de7c360d1de67d7427e6353e36e61679
 SHA1: 3516f6f16f8f4586b1df5a14e83a2a81e184d6d4
 SHA256: 6ee551fbc787d3a16305785f9cf803b63e97f5a6174b780d5343d6a82377539c
 
+Package: flatbuffers-static
+Architecture: aarch64
+Installed-Size: 1184
+Maintainer: @termux
+Version: 26.12.11-1
+Homepage: https://github.com/google/flatbuffers
+Depends: flatbuffers (= 26.12.11-1)
+Description: Static libraries for flatbuffers
+Filename: ./flatbuffers-static_26.12.11-1_aarch64.deb
+Size: 174188
+MD5sum: d2fb52a4c65f4ba4ba83b58cd84e0dd6
+SHA1: 5615ddba1cdac4f6ba98531089b84bb9fdf5126a
+SHA256: d5399376a4a3e1a31236a911fcddd21d0f256e1e4c1b29671483d4dad135def5
+
+Package: flatbuffers
+Architecture: aarch64
+Installed-Size: 4668
+Maintainer: @termux
+Version: 26.12.11-1
+Homepage: https://github.com/google/flatbuffers
+Depends: libc++
+Description: Memory Efficient Serialization Library
+Filename: ./flatbuffers_26.12.11-1_aarch64.deb
+Size: 1061588
+MD5sum: f91c30deeabc2a786834b6b1ec57c67b
+SHA1: f5bc27a1bc5a17277f608054a88e7d79702ef0eb
+SHA256: 579b3960df4379a86a6a2c619961f15352b1e01f4f0cd6743b102b2b28313d84
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 84176
