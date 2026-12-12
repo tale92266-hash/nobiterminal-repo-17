@@ -11,6 +11,20 @@ MD5sum: 7bc7fda0ecbe0d17611ada4f3da07df9
 SHA1: fca101ed1dab26c97b952ee6f4b86d18159d7868
 SHA256: eadc3bea620470aac3a3a630af0d8ed9439807cedca514e6648f281820abb418
 
+Package: dumbpipe
+Architecture: aarch64
+Installed-Size: 7228
+Maintainer: @termux
+Version: 0.40.4-1
+Homepage: https://www.dumbpipe.dev/
+Depends: resolv-conf
+Description: A CLI tool to pipe data over the network, with NAT hole punching
+Filename: ./dumbpipe_0.40.4-1_aarch64.deb
+Size: 2491368
+MD5sum: de7c360d1de67d7427e6353e36e61679
+SHA1: 3516f6f16f8f4586b1df5a14e83a2a81e184d6d4
+SHA256: 6ee551fbc787d3a16305785f9cf803b63e97f5a6174b780d5343d6a82377539c
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 84176
