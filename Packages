@@ -25,6 +25,21 @@ MD5sum: b156a6f2a0ab58a4f40eff20a038f67c
 SHA1: f8c886b3d3c4c3cc6bea7942c6466169add6ea02
 SHA256: f3f39260215d23db9009d1b5f3d73352c786717aee57a5f7883ea40e58454601
 
+Package: lux-cli
+Architecture: aarch64
+Installed-Size: 27416
+Maintainer: @termux
+Version: 0.55.6-1
+Homepage: https://lux.lumen-labs.org
+Depends: bzip2, gpgme, libgit2, libgpg-error, lua54, openssl, xz-utils
+Provides: lx
+Description: A package manager for Lua, similar to luarocks
+Filename: ./lux-cli_0.55.6-1_aarch64.deb
+Size: 8275944
+MD5sum: b558128025922a64ade51a72b4ad4ee2
+SHA1: 349e80c40c84369dc2956e097148b0940a109340
+SHA256: d82a7fb53542c56cc2ae4804c57ff4b90dbca409134aa650d5eb6b5c470291ca
+
 Package: mailpit
 Architecture: aarch64
 Installed-Size: 27144
