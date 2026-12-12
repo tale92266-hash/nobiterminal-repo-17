@@ -287,6 +287,20 @@ MD5sum: 1a1c98c61928e5e67103995790eaeee4
 SHA1: 8d3b2b875c4846746321fe26d24f0606234657b1
 SHA256: fdb21de353c4e06385d0ef3027faeb352a383051272f5ace21d3f5365f9418c9
 
+Package: sendme
+Architecture: aarch64
+Installed-Size: 10800
+Maintainer: @termux
+Version: 0.37.3-1
+Homepage: https://github.com/n0-computer/sendme
+Depends: resolv-conf
+Description: A tool to send files and directories, based on iroh
+Filename: ./sendme_0.37.3-1_aarch64.deb
+Size: 3525096
+MD5sum: b4cfb6717807d62cad72fed3fbaa59fb
+SHA1: de28fad053462f5502d80895c0868ba235502246
+SHA256: f38baf4e7f12985c7bd3bf15dabcd98ec65c39715aa31e446d21ad98c5729bac
+
 Package: sing-box
 Architecture: aarch64
 Installed-Size: 46660
