@@ -82,6 +82,20 @@ MD5sum: de7c360d1de67d7427e6353e36e61679
 SHA1: 3516f6f16f8f4586b1df5a14e83a2a81e184d6d4
 SHA256: 6ee551fbc787d3a16305785f9cf803b63e97f5a6174b780d5343d6a82377539c
 
+Package: fdupes
+Architecture: aarch64
+Installed-Size: 156
+Maintainer: @termux
+Version: 2.5.2-1
+Homepage: https://github.com/adrianlopezroche/fdupes
+Depends: libsqlite, ncurses, pcre2
+Description: Duplicates file detector
+Filename: ./fdupes_2.5.2-1_aarch64.deb
+Size: 42044
+MD5sum: 7c2bb5bf30c8066eb77de4ab8a1fa370
+SHA1: b07700db876d0bf8a53ba379b687f809ce9bbdb2
+SHA256: 7c94ca4e665ca4813e193a29d9a09746fbc8e5c39f66b91c3870026bcfb280ab
+
 Package: flatbuffers-static
 Architecture: aarch64
 Installed-Size: 1184
