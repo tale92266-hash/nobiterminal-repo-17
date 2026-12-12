@@ -110,6 +110,36 @@ MD5sum: f91c30deeabc2a786834b6b1ec57c67b
 SHA1: f5bc27a1bc5a17277f608054a88e7d79702ef0eb
 SHA256: 579b3960df4379a86a6a2c619961f15352b1e01f4f0cd6743b102b2b28313d84
 
+Package: flex-static
+Architecture: aarch64
+Installed-Size: 36
+Maintainer: @termux
+Version: 2.7.20-1
+Homepage: https://github.com/westes/flex
+Depends: flex (= 2.7.20-1)
+Description: Static libraries for flex
+Filename: ./flex-static_2.7.20-1_aarch64.deb
+Size: 1900
+MD5sum: 1822918dbd19c3905c1a60296d07e3f7
+SHA1: d9a71219950241a3d42c470cd0323e7f7b6ea7d1
+SHA256: 3463f7ec7304cb923e771b7f0795796b4d406f28193c9826653f83e4f92c71b6
+
+Package: flex
+Architecture: aarch64
+Installed-Size: 1316
+Maintainer: @termux
+Version: 2.7.20-1
+Homepage: https://github.com/westes/flex
+Depends: m4
+Conflicts: flex-dev
+Replaces: flex-dev
+Description: Fast lexical analyser generator
+Filename: ./flex_2.7.20-1_aarch64.deb
+Size: 251396
+MD5sum: 7e8971ffeceec28ae1c5bc117238ca9e
+SHA1: 8cb74ea52fe88b3e145577703bba730626f95108
+SHA256: 3691111f33f2238b88846838d8096dbc7272fcfb61bcb87f5a14b07b45bce788
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 84176
