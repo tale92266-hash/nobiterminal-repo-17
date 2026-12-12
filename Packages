@@ -473,6 +473,20 @@ MD5sum: 7e1bb4e3ccb7a933a51ed53451659229
 SHA1: eec896f780c67d4f2c79be52fe9a35f2eaf19fd3
 SHA256: 84c910977821a83da62331ff71b48aac05dddd84553fb0ec2fedd9bf96cc85b8
 
+Package: python-pymupdf
+Architecture: aarch64
+Installed-Size: 1844
+Maintainer: @termux
+Version: 2.2-1
+Homepage: https://github.com/pymupdf/PyMuPDF
+Depends: freetype, gumbo-parser, harfbuzz, jbig2dec, leptonica, libc++, libjpeg-turbo, mupdf, openjpeg, python, python-mupdf, tesseract
+Description: Python bindings for MuPDF's rendering library
+Filename: ./python-pymupdf_2.2-1_aarch64.deb
+Size: 344416
+MD5sum: 7d04478fefc11eee5e2c4c02ea649370
+SHA1: d7432e0f5210e2d40aca2389901e5e34af3160a4
+SHA256: 3ad62c925673157991340942e05d86b79f431f39e62b364bdecaa501649af3b8
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16760
