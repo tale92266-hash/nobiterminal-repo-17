@@ -178,3 +178,16 @@ Size: 9325308
 MD5sum: a931e6c507e0643f41154a26fd49fb64
 SHA1: 5b45a577d455a8081526fcc67d9fa3d0e486e95f
 SHA256: e1f7ea48711a80c179e0297ba99f16d58207ae6371eb4da4aace71d516acb0e9
+
+Package: vulkan-utility-libraries
+Architecture: aarch64
+Installed-Size: 8512
+Maintainer: @termux
+Version: 1.4.371-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Utility-Libraries
+Description: Utility Libraries for Vulkan
+Filename: ./vulkan-utility-libraries_1.4.371-1_aarch64.deb
+Size: 650264
+MD5sum: c44a229031ce8572501457f343adbaac
+SHA1: 26c98711297edc2cff7da0c337a7fd986313f4f9
+SHA256: 6480b35a45d6e48785c5ae98ce0aa27a9ca68b8d72da53b511a301310db978eb
