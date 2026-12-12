@@ -311,6 +311,20 @@ MD5sum: 861389f60cf9c03addbf51348061b9aa
 SHA1: 56df35273674c84edfcc285ae37620adece2ee25
 SHA256: 88508f2b03bb83a894d87526b85899c0862c0564d6f57ebc2dae4653f744247b
 
+Package: monetdb
+Architecture: aarch64
+Installed-Size: 17560
+Maintainer: @termux
+Version: 11.55.11-1
+Homepage: https://www.monetdb.org/
+Depends: libandroid-sysv-semaphore, libbz2, libcurl, libiconv, liblz4, liblzma, libxml2, netcdf-c, pcre2, readline, zlib
+Description: A high-performance database kernel for query-intensive applications
+Filename: ./monetdb_11.55.11-1_aarch64.deb
+Size: 3297108
+MD5sum: c583adfdcd394317d6f17bb4932d033e
+SHA1: 73fcdc15f4f177c86f6eb2b4f0419baf70c6f594
+SHA256: 495ffe09fac9234c37469297160abc4431b7316d89e5cbe7339fa6e196ef3ca5
+
 Package: mongosh
 Architecture: aarch64
 Installed-Size: 15692
