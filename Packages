@@ -165,3 +165,16 @@ Size: 10207980
 MD5sum: 52f4f78862142ac0ba920c2ff0f34f65
 SHA1: 2deffc3b0ed757abbc22c235b8e5490d97168284
 SHA256: 34a10031ee254ed7bb05223ae9203d63f6a872384e982e42a03ffbf99fafed24
+
+Package: vale
+Architecture: aarch64
+Installed-Size: 34952
+Maintainer: @termux
+Version: 3.31.0-1
+Homepage: https://vale.sh
+Description: A syntax-aware linter for prose built with speed and extensibility in mind
+Filename: ./vale_3.31.0-1_aarch64.deb
+Size: 9325308
+MD5sum: a931e6c507e0643f41154a26fd49fb64
+SHA1: 5b45a577d455a8081526fcc67d9fa3d0e486e95f
+SHA256: e1f7ea48711a80c179e0297ba99f16d58207ae6371eb4da4aace71d516acb0e9
