@@ -197,6 +197,20 @@ MD5sum: 0ad0957941fc69b494314e01be0f71ab
 SHA1: 01d27593360dbfb0c168ecd098e30d301babae8f
 SHA256: d7a761e6f032a8406d92e141b02b89494810b87eb30c3bb04c4c8bf180965a23
 
+Package: hledger
+Architecture: aarch64
+Installed-Size: 79152
+Maintainer: Andriy Mykhaylyk <erp.lsf@gmail.com>
+Version: 2.0-1
+Homepage: https://hledger.org/
+Depends: asciinema, libandroid-posix-semaphore, libandroid-utimes, libffi, libgmp, libiconv, ncurses, zlib
+Description: Robust, friendly, fast plain text accounting software. (CLI only)
+Filename: ./hledger_2.0-1_aarch64.deb
+Size: 10233704
+MD5sum: 0a89122461e34aebda1e9d8bbae0f07a
+SHA1: b6108a23ccd3d3d2de7926427d07ba63666d74cc
+SHA256: 479f8b5dc19c5dc33b038218e412381e6ee323d72efeaaad0194339d2b9f9440
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67216
