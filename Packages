@@ -38,6 +38,20 @@ MD5sum: 861389f60cf9c03addbf51348061b9aa
 SHA1: 56df35273674c84edfcc285ae37620adece2ee25
 SHA256: 88508f2b03bb83a894d87526b85899c0862c0564d6f57ebc2dae4653f744247b
 
+Package: mongosh
+Architecture: aarch64
+Installed-Size: 15692
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.14.4-1
+Homepage: https://github.com/mongodb-js/mongosh
+Depends: nodejs | nodejs-lts
+Description: The MongoDB Shell
+Filename: ./mongosh_2.14.4-1_aarch64.deb
+Size: 2927764
+MD5sum: e9ee371d69e8f7293d65b19e86096cd3
+SHA1: 2e11251748ce680d1f7f41eb147d4b03099993a5
+SHA256: 2deb348b2e0cb9872cfda6057ae272bc8f54e7988784c8b4b70bad6a3761dacf
+
 Package: samba
 Architecture: aarch64
 Installed-Size: 29208
