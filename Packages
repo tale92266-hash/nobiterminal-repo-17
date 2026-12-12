@@ -367,6 +367,20 @@ MD5sum: 861389f60cf9c03addbf51348061b9aa
 SHA1: 56df35273674c84edfcc285ae37620adece2ee25
 SHA256: 88508f2b03bb83a894d87526b85899c0862c0564d6f57ebc2dae4653f744247b
 
+Package: marksman
+Architecture: aarch64
+Installed-Size: 17720
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2026.02.08-3
+Homepage: https://github.com/artempyanykh/marksman
+Depends: dotnet-host, dotnet-runtime-9.0
+Description: LSP language server for editing Markdown files
+Filename: ./marksman_2026.02.08-3_aarch64.deb
+Size: 4026972
+MD5sum: 3110571b5a93639b027fd5299cabc317
+SHA1: 5ceb2e8161b19a24ee82648c9a7822ada240dace
+SHA256: d5fcb2785a20f5392b9a769634a1f728b4416faf28184bcf77d7507bc21fcd53
+
 Package: monetdb
 Architecture: aarch64
 Installed-Size: 17560
