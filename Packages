@@ -11,3 +11,16 @@ Size: 14445576
 MD5sum: 36df1128a78506c511c88b8f85006748
 SHA1: 56d0cfcd8e97f2ced967356c1fedc40caf474a95
 SHA256: 172e235c40cae131ef79d37c7c9eb894efd1e8e623d32342420a06ca2dc5c605
+
+Package: lego
+Architecture: aarch64
+Installed-Size: 72276
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.10.1-1
+Homepage: https://github.com/go-acme/lego
+Description: Let's Encrypt/ACME client and library written in Go
+Filename: ./lego_5.10.1-1_aarch64.deb
+Size: 13900408
+MD5sum: b156a6f2a0ab58a4f40eff20a038f67c
+SHA1: f8c886b3d3c4c3cc6bea7942c6466169add6ea02
+SHA256: f3f39260215d23db9009d1b5f3d73352c786717aee57a5f7883ea40e58454601
