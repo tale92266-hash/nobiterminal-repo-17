@@ -11,6 +11,19 @@ MD5sum: 7bc7fda0ecbe0d17611ada4f3da07df9
 SHA1: fca101ed1dab26c97b952ee6f4b86d18159d7868
 SHA256: eadc3bea620470aac3a3a630af0d8ed9439807cedca514e6648f281820abb418
 
+Package: flyctl
+Architecture: aarch64
+Installed-Size: 84176
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 0.5.32-1
+Homepage: https://fly.io
+Description: Command line tools for fly.io services
+Filename: ./flyctl_0.5.32-1_aarch64.deb
+Size: 18428216
+MD5sum: d7496e3f3efb391dfebff288272fbd37
+SHA1: 9f792d2e6500c746206e896f17cba973f5276777
+SHA256: 54460aff5883cf3e24391f4f0302f7d177f3902788b0d3c2e7f4e0645198752e
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67216
