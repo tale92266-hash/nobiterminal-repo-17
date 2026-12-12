@@ -650,6 +650,20 @@ MD5sum: b44b50ef5182749258d66bf69860efd6
 SHA1: b6817832950c0150c6120cf05706e2a845e9a951
 SHA256: 1d3dcdde6e97532ae4b88fb74040edacd3cd121307480f06da474b584dc2888e
 
+Package: tcc
+Architecture: aarch64
+Installed-Size: 1120
+Maintainer: @termux
+Version: 1:0.9.28~p20261118-1
+Homepage: https://bellard.org/tcc/
+Depends: ndk-sysroot
+Description: Tiny C Compiler
+Filename: ./tcc_1:0.9.28~p20261118-1_aarch64.deb
+Size: 227540
+MD5sum: a0df6530d363e5af5b85242d68466976
+SHA1: bab27f3917fc5bcec937b46b5a5af291ee25c6b5
+SHA256: 813ee5bf81c18682c98c3a39da719301f76c5e78c20babf8c959b399a7bb48ed
+
 Package: ty
 Architecture: aarch64
 Installed-Size: 31808
