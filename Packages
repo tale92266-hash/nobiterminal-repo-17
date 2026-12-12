@@ -297,6 +297,22 @@ MD5sum: a931e6c507e0643f41154a26fd49fb64
 SHA1: 5b45a577d455a8081526fcc67d9fa3d0e486e95f
 SHA256: e1f7ea48711a80c179e0297ba99f16d58207ae6371eb4da4aace71d516acb0e9
 
+Package: vulkan-loader-generic
+Architecture: aarch64
+Installed-Size: 660
+Maintainer: @termux
+Version: 1.4.371-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Loader
+Conflicts: vulkan-loader-android
+Recommends: vulkan-icd
+Provides: vulkan-loader-android
+Description: Vulkan Loader
+Filename: ./vulkan-loader-generic_1.4.371-1_aarch64.deb
+Size: 145092
+MD5sum: 40f151764a6927f8d9f301e704fd00f4
+SHA1: fe6b3e20b482b57dedbf5eb0ef162671a5492040
+SHA256: a4850a08e43eee854b1d4083a358127b499ec6ce086f4df1bac5cf55d752eb45
+
 Package: vulkan-utility-libraries
 Architecture: aarch64
 Installed-Size: 8512
