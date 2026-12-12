@@ -675,3 +675,17 @@ Size: 2599156
 MD5sum: 474183ef203338ceb694a2e18dae851e
 SHA1: e6755a0aa0f2352d4aa159d641dceef112eaf36e
 SHA256: 3a0938ca6138be5a03890e4f9c50ae2d0df2afd7b41063f175da178c53eae60d
+
+Package: yosys
+Architecture: aarch64
+Installed-Size: 75980
+Maintainer: @termux
+Version: 0.71-2
+Homepage: https://yosyshq.net/yosys/
+Depends: graphviz, libandroid-glob, libandroid-spawn, libc++, libffi, ncurses, readline, tcl, zlib, python
+Description: A framework for RTL synthesis tools
+Filename: ./yosys_0.71-2_aarch64.deb
+Size: 17562068
+MD5sum: bf91e2f73a6b99fe2c416818a5e733b7
+SHA1: 4f255045ff52d3ecb6ae3b4813d1027b1f49ce96
+SHA256: fc5e7b9b3bf9c218be7f8f3bdfe86799cc33295edc07bd19a9d81d71542b4a63
