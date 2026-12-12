@@ -83,6 +83,36 @@ MD5sum: dd183678d8acbd27ad857043107fb019
 SHA1: 1b55f7801909fd05b3ae4c32c3deb6da0b3f396a
 SHA256: b7ec374fcab98cd5f81345fdea129dbba831498d18645e100789ca0600c4fc46
 
+Package: ollama-backend-vulkan
+Architecture: aarch64
+Installed-Size: 25744
+Maintainer: @termux
+Version: 0.40.22-1
+Homepage: https://ollama.com/
+Depends: ollama (= 0.40.22-1)
+Recommends: vulkan-loader
+Suggests: vulkan-loader-generic, mesa-vulkan-icd-freedreno
+Description: Vulkan Backend for Ollama
+Filename: ./ollama-backend-vulkan_0.40.22-1_aarch64.deb
+Size: 2807100
+MD5sum: cec00ac5ed49573424e9844c1b09584f
+SHA1: b65bdfb2ea3e882e050b04807df6d875805ceaf2
+SHA256: ad4819b0116c02f0cf0d625bbdde8d1e71812f223d032b5a0c98d395076e9dd7
+
+Package: ollama
+Architecture: aarch64
+Installed-Size: 64796
+Maintainer: @termux
+Version: 0.40.22-1
+Homepage: https://ollama.com/
+Depends: libandroid-spawn, libc++
+Description: Get up and running with large language models
+Filename: ./ollama_0.40.22-1_aarch64.deb
+Size: 14838616
+MD5sum: b9369f636ac9056e55a58bff1d682de3
+SHA1: e986790ed37c395b9324f679b0d00786a4d8f81e
+SHA256: df103672baaf473d449b55320e3ceac26b1a445b7a2e657f9828e7164582387a
+
 Package: samba
 Architecture: aarch64
 Installed-Size: 29208
