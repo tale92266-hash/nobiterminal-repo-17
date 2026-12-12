@@ -143,6 +143,19 @@ MD5sum: b298689b1dbf42d74bd0a8df57ea13c6
 SHA1: 7b3932f48b791c2e847c3d37e91fc5d7c213218e
 SHA256: 426649280a8c6b7eea0ff8afc44ea6a4c654c7b31fc5ea9ba37fd49671c72b0d
 
+Package: luau
+Architecture: aarch64
+Installed-Size: 14660
+Maintainer: @CosmyBeyondStars
+Version: 0.750-1
+Homepage: https://github.com/luau-lang/luau
+Description: A small, fast, and embeddable programming language based on Lua with a gradual type system.
+Filename: ./luau_0.750-1_aarch64.deb
+Size: 2432132
+MD5sum: 10a77370ee2304730363f2fc7b2d40b4
+SHA1: 8cf9d2c2f7040423119a2629064b7671f94ca3c3
+SHA256: e22edda882586701a978393dfd86d0f14e084ac36dfc4102f72c0be0437ae967
+
 Package: lux-cli
 Architecture: aarch64
 Installed-Size: 27416
