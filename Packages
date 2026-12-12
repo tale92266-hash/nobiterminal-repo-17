@@ -1,3 +1,16 @@
+Package: dasel
+Architecture: aarch64
+Installed-Size: 12788
+Maintainer: @termux
+Version: 3.12.1-1
+Homepage: https://github.com/TomWright/dasel
+Description: Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single utility
+Filename: ./dasel_3.12.1-1_aarch64.deb
+Size: 3319176
+MD5sum: 7bc7fda0ecbe0d17611ada4f3da07df9
+SHA1: fca101ed1dab26c97b952ee6f4b86d18159d7868
+SHA256: eadc3bea620470aac3a3a630af0d8ed9439807cedca514e6648f281820abb418
+
 Package: hugo
 Architecture: aarch64
 Installed-Size: 67216
