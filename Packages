@@ -96,6 +96,20 @@ MD5sum: 7bc7fda0ecbe0d17611ada4f3da07df9
 SHA1: fca101ed1dab26c97b952ee6f4b86d18159d7868
 SHA256: eadc3bea620470aac3a3a630af0d8ed9439807cedca514e6648f281820abb418
 
+Package: deno
+Architecture: aarch64
+Installed-Size: 121260
+Maintainer: @licy183
+Version: 1:2.9.9-1
+Homepage: https://deno.land/
+Depends: libandroid-stub, libffi, libsqlite, zlib
+Description: A modern runtime for JavaScript and TypeScript
+Filename: ./deno_1:2.9.9-1_aarch64.deb
+Size: 31578304
+MD5sum: 286b41c588d3b25b4d37f866434992bb
+SHA1: 471f4cb90c4fbb39523f969b1d301ed01fff3ec6
+SHA256: 1045bb3c226d5453820e4281b4d941f3dd4b1ae167a6664c834fd169795c6780
+
 Package: dumbpipe
 Architecture: aarch64
 Installed-Size: 7228
@@ -367,6 +381,19 @@ Size: 172944
 MD5sum: b298689b1dbf42d74bd0a8df57ea13c6
 SHA1: 7b3932f48b791c2e847c3d37e91fc5d7c213218e
 SHA256: 426649280a8c6b7eea0ff8afc44ea6a4c654c7b31fc5ea9ba37fd49671c72b0d
+
+Package: librusty-v8
+Architecture: aarch64
+Installed-Size: 176640
+Maintainer: @licy183
+Version: 1:2.9.9-1
+Homepage: https://deno.land/
+Description: High quality Rust bindings to V8's C++ API
+Filename: ./librusty-v8_1:2.9.9-1_aarch64.deb
+Size: 19543228
+MD5sum: 160dfb88cdbcc59afa241b8ccc1c575d
+SHA1: 2cb52709b08f4e186aa3d49754525d309ac2dbf5
+SHA256: 2f2a55deef97ab1e83da942dcf0306903f8c0b2a935b04a3ba5fb0c5fd8b674f
 
 Package: luau
 Architecture: aarch64
