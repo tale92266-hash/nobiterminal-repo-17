@@ -254,6 +254,21 @@ MD5sum: 41dbb753f9d4fbd969a36fa8b87586c4
 SHA1: b0e179cda0ac6982754a4ac893a99289baffe268
 SHA256: 4bd935b02428fcba55be8db21d3dc851640a26efaabc8d9d2c323c23998d74df
 
+Package: git-annex
+Architecture: aarch64
+Installed-Size: 110204
+Maintainer: Aditya Alok <alok@termux.dev>
+Version: 10.20261215-1
+Homepage: https://git-annex.branchable.com
+Depends: botan3, zlib, libandroid-posix-semaphore, libandroid-utimes, libffi, libiconv, libgmp, libmagic, libsqlite
+Recommends: git, rsync, gnupg
+Description: Manage large files with git, without storing the file contents in git
+Filename: ./git-annex_10.20261215-1_aarch64.deb
+Size: 14552324
+MD5sum: e6cd90b19adca232b4ded383c8bcd9fb
+SHA1: e5dc84999667e1d315c23581634d7e82a42ae35d
+SHA256: cf5c0dc357748ddc9798688fae958e27894c4458690637ccac09190996de8c94
+
 Package: go-musicfox
 Architecture: aarch64
 Installed-Size: 38996
