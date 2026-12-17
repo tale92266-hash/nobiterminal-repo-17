@@ -1422,6 +1422,21 @@ MD5sum: e9ee371d69e8f7293d65b19e86096cd3
 SHA1: 2e11251748ce680d1f7f41eb147d4b03099993a5
 SHA256: 2deb348b2e0cb9872cfda6057ae272bc8f54e7988784c8b4b70bad6a3761dacf
 
+Package: mycli
+Architecture: aarch64
+Installed-Size: 2860
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.33.2-1
+Homepage: https://mycli.net
+Depends: python, python-pip, python-cryptography, python-pycryptodomex
+Recommends: fzf
+Description: CLI for MySQL/MariaDB with auto-completion and syntax highlighting
+Filename: ./mycli_2.33.2-1_aarch64.deb
+Size: 341588
+MD5sum: 66a2b42eff3866890169f8831c7ed422
+SHA1: bda2f4fadc1c7ce9db6ee6f574f0e3714d42f3da
+SHA256: 8ed9e55cb2f5e12b19a8e2220dc2d44e33e3fe6fc7f3887cb6a404b72e878282
+
 Package: nchat
 Architecture: aarch64
 Installed-Size: 53344
