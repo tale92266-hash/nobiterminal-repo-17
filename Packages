@@ -812,6 +812,20 @@ MD5sum: 41dbb753f9d4fbd969a36fa8b87586c4
 SHA1: b0e179cda0ac6982754a4ac893a99289baffe268
 SHA256: 4bd935b02428fcba55be8db21d3dc851640a26efaabc8d9d2c323c23998d74df
 
+Package: gecode
+Architecture: aarch64
+Installed-Size: 23776
+Maintainer: @termux
+Version: 6.6.3-1
+Homepage: https://www.gecode.dev/
+Depends: libc++
+Description: Generic Constraint Development Environment
+Filename: ./gecode_6.6.3-1_aarch64.deb
+Size: 2995044
+MD5sum: 840bac268705b2d55383023bdaa29995
+SHA1: 8ac66c95cff6f3f73f319836e641c509696ebab0
+SHA256: 301176c7d6e80abda10dd6aeeb12ab1ccf05f439508abbbba41d99bc485fe8e5
+
 Package: gifsicle
 Architecture: aarch64
 Installed-Size: 368
