@@ -177,6 +177,20 @@ MD5sum: 7da874ee50fe57d485e87830cd7f1746
 SHA1: 3ff9e2112ca863b7c93bcc360249def4f367feb6
 SHA256: ee160527048ddd1747ec98f9a756ab208d44961d3759c3b1e335fa61a81ba414
 
+Package: byobu
+Architecture: all
+Installed-Size: 2320
+Maintainer: @termux
+Version: 7.25-1
+Homepage: https://www.byobu.org/
+Depends: gawk, tmux
+Description: Byobu is a GPLv3 open source text-based window manager and terminal multiplexer
+Filename: ./byobu_7.25-1_all.deb
+Size: 779328
+MD5sum: 220a05c6bdf80a051a897b30da63a910
+SHA1: e6517092252d90d4a14cadec438fff9081877ed0
+SHA256: 4d6e40edfbb66e75c88f4fa9a9dc46743c6c3c7e70cff192d564bc359f6e0448
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92152
