@@ -1903,6 +1903,20 @@ MD5sum: f226c3828c635cf31d4ff6df5257fa25
 SHA1: f124845b349ab7ff32b42a75f70b2a22767cf1fc
 SHA256: db4be20c6102014fa2ec6437a20dbfd1c898326302e178fe6190f064aea35b27
 
+Package: sabnzbd
+Architecture: all
+Installed-Size: 8792
+Maintainer: @termux
+Version: 5.2.0-1
+Homepage: https://sabnzbd.org/
+Depends: python, python-cryptography, python-sabyenc3, termux-tools, par2, unrar, 7zip, unzip
+Description: Fully automated Usenet Binary Downloader
+Filename: ./sabnzbd_5.2.0-1_all.deb
+Size: 1199312
+MD5sum: 9333a6496a43d0c7c34f43ac66afa31c
+SHA1: f7701a6c270aa3daa984fa5e498d15fac747658e
+SHA256: 163e2a70e851974302ce88b41d7fb3b6f42f7a7785d547a601064082d2fefaa1
+
 Package: samba
 Architecture: aarch64
 Installed-Size: 29208
