@@ -1740,6 +1740,20 @@ MD5sum: bdc814e7c90993800ce080808f33dc8b
 SHA1: 8c50459aba134017b101f6e240c038a2f2319cbe
 SHA256: bfcbb8fa82a6a9e9a5ef4a0a53f70b014fd5c710c6b817859384edaf17ac2aa2
 
+Package: spirv-tools
+Architecture: aarch64
+Installed-Size: 38768
+Maintainer: @termux
+Version: 1.4.370.0-1
+Homepage: https://github.com/KhronosGroup/SPIRV-Tools
+Depends: libc++
+Description: SPIR-V Tools
+Filename: ./spirv-tools_1.4.370.0-1_aarch64.deb
+Size: 4002936
+MD5sum: 8ab364f849c49030d2189fbe09b3abe0
+SHA1: 6803afe4072cecf6fa80975f4c58826ca8b892aa
+SHA256: d0f62a1ef195bd8fed2b508d5b546582a1c5f63f1fca1d6c909b41201ebb86eb
+
 Package: storj-uplink
 Architecture: aarch64
 Installed-Size: 17256
