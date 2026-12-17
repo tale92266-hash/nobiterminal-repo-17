@@ -432,6 +432,20 @@ MD5sum: 1822918dbd19c3905c1a60296d07e3f7
 SHA1: d9a71219950241a3d42c470cd0323e7f7b6ea7d1
 SHA256: 3463f7ec7304cb923e771b7f0795796b4d406f28193c9826653f83e4f92c71b6
 
+Package: flex-static
+Architecture: aarch64
+Installed-Size: 36
+Maintainer: @termux
+Version: 2.7.22-1
+Homepage: https://github.com/westes/flex
+Depends: flex (= 2.7.22-1)
+Description: Static libraries for flex
+Filename: ./flex-static_2.7.22-1_aarch64.deb
+Size: 1900
+MD5sum: 7f3c1f7185ead11d97a406773e10512d
+SHA1: 975879bf70ccc2dd95350d37dcf025c71071caba
+SHA256: 364f886d2e506bde878a57124eb2f1982221588a480c575c43e9eccb28ee5187
+
 Package: flex
 Architecture: aarch64
 Installed-Size: 1316
@@ -448,6 +462,22 @@ MD5sum: 7e8971ffeceec28ae1c5bc117238ca9e
 SHA1: 8cb74ea52fe88b3e145577703bba730626f95108
 SHA256: 3691111f33f2238b88846838d8096dbc7272fcfb61bcb87f5a14b07b45bce788
 
+Package: flex
+Architecture: aarch64
+Installed-Size: 1320
+Maintainer: @termux
+Version: 2.7.22-1
+Homepage: https://github.com/westes/flex
+Depends: m4
+Conflicts: flex-dev
+Replaces: flex-dev
+Description: Fast lexical analyser generator
+Filename: ./flex_2.7.22-1_aarch64.deb
+Size: 253004
+MD5sum: ffceb31e5e12611db512c388c11b2fa2
+SHA1: 9ce18fc53539ff5af68527cbe8ee11bbef5442db
+SHA256: 8078b694a4f3f0b2a4dc64eaceaa898861b021dd1d3cd13c10411d50ec532e45
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 84176
@@ -460,6 +490,20 @@ Size: 18428216
 MD5sum: d7496e3f3efb391dfebff288272fbd37
 SHA1: 9f792d2e6500c746206e896f17cba973f5276777
 SHA256: 54460aff5883cf3e24391f4f0302f7d177f3902788b0d3c2e7f4e0645198752e
+
+Package: frei0r-plugins
+Architecture: aarch64
+Installed-Size: 4152
+Maintainer: @termux
+Version: 3.9.1-1
+Homepage: https://www.dyne.org/software/frei0r/
+Depends: libc++, libcairo
+Description: Minimalistic plugin API for video effects
+Filename: ./frei0r-plugins_3.9.1-1_aarch64.deb
+Size: 530556
+MD5sum: da9ef907d9a9e94fd0b70aa049e5e265
+SHA1: 712a777f6daa9e028134f15339c946eb3564aff5
+SHA256: ca3fd859cc57e2c35f8db4a003ddca94520a4da49a4a98bc2336293769d89352
 
 Package: gdal
 Architecture: aarch64
@@ -518,6 +562,20 @@ Size: 9538596
 MD5sum: 0ad0957941fc69b494314e01be0f71ab
 SHA1: 01d27593360dbfb0c168ecd098e30d301babae8f
 SHA256: d7a761e6f032a8406d92e141b02b89494810b87eb30c3bb04c4c8bf180965a23
+
+Package: go-musicfox
+Architecture: aarch64
+Installed-Size: 39204
+Maintainer: @anhoder
+Version: 5.4.0-1
+Homepage: https://github.com/go-musicfox/go-musicfox
+Depends: libc++, libflac, libvorbis
+Description: A netease music player in terminal.
+Filename: ./go-musicfox_5.4.0-1_aarch64.deb
+Size: 9583284
+MD5sum: d1c3f010bfc71e7b9f36743fb37387f9
+SHA1: 0b9f369e14e0f86e90ea0988dffa143f9b3aeede
+SHA256: 405783aa15788cde291084680abc9b2841785d775d58c19192ef4aae1d10fe34
 
 Package: hledger-ui
 Architecture: aarch64
@@ -1171,6 +1229,19 @@ MD5sum: b44b50ef5182749258d66bf69860efd6
 SHA1: b6817832950c0150c6120cf05706e2a845e9a951
 SHA256: 1d3dcdde6e97532ae4b88fb74040edacd3cd121307480f06da474b584dc2888e
 
+Package: stylua
+Architecture: aarch64
+Installed-Size: 6884
+Maintainer: @termux
+Version: 2.7.0-1
+Homepage: https://github.com/JohnnyMorganz/StyLua
+Description: An opinionated Lua code formatter
+Filename: ./stylua_2.7.0-1_aarch64.deb
+Size: 1788876
+MD5sum: eb3ed0bbfa9f966c6926b7861aebd03f
+SHA1: d00e5b86fe403cbf7f04f72e0a20747f719e65ef
+SHA256: 183c36cc53eb5ab9e689edf4ccb7c68eb5c4d1d48596ee615fdffda6b930f396
+
 Package: swi-prolog
 Architecture: aarch64
 Installed-Size: 23120
@@ -1211,6 +1282,21 @@ Size: 10152
 MD5sum: 23925cd3d6d53b46352b752b26aa1a05
 SHA1: b8a09006a12db06873cf3c571af31587888f9069
 SHA256: 7e4a3dd43c566350528768bb22e895796a894c56e3bb4409b6bcf73f7290f7f1
+
+Package: tree-sitter
+Architecture: aarch64
+Installed-Size: 8940
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.27.3-1
+Homepage: https://tree-sitter.github.io/
+Breaks: libtreesitter
+Replaces: libtreesitter
+Description: An incremental parsing system for programming tools
+Filename: ./tree-sitter_0.27.3-1_aarch64.deb
+Size: 2487068
+MD5sum: f6a38e9bc710142942e6b34eea6673d2
+SHA1: 455691e6030656d1709e850845558d002fde08b7
+SHA256: 4fd3989a46b6fb5e90f1f176617b9ff65eb28d1bd14a02e43ec44d964ad2798f
 
 Package: ty
 Architecture: aarch64
@@ -1322,6 +1408,20 @@ Size: 650264
 MD5sum: c44a229031ce8572501457f343adbaac
 SHA1: 26c98711297edc2cff7da0c337a7fd986313f4f9
 SHA256: 6480b35a45d6e48785c5ae98ce0aa27a9ca68b8d72da53b511a301310db978eb
+
+Package: vulkan-validation-layers
+Architecture: aarch64
+Installed-Size: 28136
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-ValidationLayers
+Depends: libc++, vulkan-loader
+Description: Vulkan Validation Layers
+Filename: ./vulkan-validation-layers_1.4.370-1_aarch64.deb
+Size: 5088124
+MD5sum: 39f247bde9c0cbcaac9ab1db49b3a51e
+SHA1: 9393cfe293f130fc4924f56e236781d363dbd9a9
+SHA256: fa65b93397e8610a26cf5181ac5bbc6b01d94aa50e300d6897cb901a1986e1ef
 
 Package: watchexec
 Architecture: aarch64
