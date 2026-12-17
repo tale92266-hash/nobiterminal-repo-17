@@ -1780,6 +1780,20 @@ MD5sum: bed53699fc7b336a276fef8f5302230a
 SHA1: 8f373236d471cf7a2ead583240001fc98c29d7f2
 SHA256: abd6355a5e2a193c939a2b7aa5c90bd9dc65a0a10814a388b0d30163dfd4d09f
 
+Package: python-apsw
+Architecture: aarch64
+Installed-Size: 3240
+Maintainer: @termux
+Version: 3.55.0.0-1
+Homepage: https://rogerbinns.github.io/apsw/
+Depends: libsqlite, python
+Description: Another Python SQLite Wrapper
+Filename: ./python-apsw_3.55.0.0-1_aarch64.deb
+Size: 761192
+MD5sum: c159206cd5501bfd6634dd26c70aa140
+SHA1: de8d5563738536c700d00492307eb175144fef36
+SHA256: b6615f570f1a4fa9f4dac57e6e4f7dea6c027235d0e504560403e22723d5a847
+
 Package: python-ctranslate2
 Architecture: aarch64
 Installed-Size: 1648
