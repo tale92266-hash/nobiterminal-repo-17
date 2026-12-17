@@ -1758,6 +1758,36 @@ MD5sum: 53d71bc2542517589083908deb1ecfc8
 SHA1: 142587444862af42f240d2eb7e073877ff6d7cc7
 SHA256: 9008620f1539b5f2902bc2c217c15c549f2af70f773323fbab0b204af6d5e710
 
+Package: rhash-static
+Architecture: aarch64
+Installed-Size: 360
+Maintainer: @termux
+Version: 1.4.7-1
+Homepage: https://github.com/rhash/RHash
+Depends: rhash (= 1.4.7-1)
+Description: Static libraries for rhash
+Filename: ./rhash-static_1.4.7-1_aarch64.deb
+Size: 135596
+MD5sum: ec8a1b3b23850a0fffb256d61eab10f4
+SHA1: c042279060ebeea996f1fc4d728b8e21cccd89ab
+SHA256: 99e67b49e60b9ed989ca15ce3f17fe66b83f907af876ab7760b15a9b1f754512
+
+Package: rhash
+Architecture: aarch64
+Installed-Size: 392
+Maintainer: @termux
+Version: 1.4.7-1
+Homepage: https://github.com/rhash/RHash
+Depends: openssl
+Conflicts: librhash, rhash-dev
+Replaces: librhash, rhash-dev
+Description: Console utility for calculation and verification of magnet links and a wide range of hash sums
+Filename: ./rhash_1.4.7-1_aarch64.deb
+Size: 167544
+MD5sum: f5612bd6188e62734ffcb1e347ce11e8
+SHA1: 1f89f0d8abea537a7f9334706fc0de5e5e5ecc9d
+SHA256: de4fb0c39e3d639e01bcf32453b5a3338f287522d498e23b7b1a7460334f7cdd
+
 Package: rust-analyzer
 Architecture: aarch64
 Installed-Size: 36316
