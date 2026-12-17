@@ -96,6 +96,19 @@ MD5sum: d3f2bd4eb19a78e01bc3a5e38efd5b6f
 SHA1: 821effbd79bd704309712df63a6ff5c06cc0bb26
 SHA256: 712b702930a9c708f11c0403bf1f1b4cd10afee51570ed3d1fc84d36da9adf3a
 
+Package: astyle
+Architecture: aarch64
+Installed-Size: 1080
+Maintainer: @termux
+Version: 3.6.30-1
+Homepage: https://astyle.sourceforge.net/
+Description: Source code formatter for C-like programming languages
+Filename: ./astyle_3.6.30-1_aarch64.deb
+Size: 223680
+MD5sum: 0f99918e07c18745fdfebc4dc9b27c43
+SHA1: 7e61308bdff0725b688233070745a4974ca00f25
+SHA256: edf4dc82c9d6592c88dd194ea82c45452f29d8a270ee7e9088f655bf23149c1a
+
 Package: atuin
 Architecture: aarch64
 Installed-Size: 61820
@@ -585,6 +598,34 @@ MD5sum: de7c360d1de67d7427e6353e36e61679
 SHA1: 3516f6f16f8f4586b1df5a14e83a2a81e184d6d4
 SHA256: 6ee551fbc787d3a16305785f9cf803b63e97f5a6174b780d5343d6a82377539c
 
+Package: enchant-static
+Architecture: aarch64
+Installed-Size: 180
+Maintainer: @termux
+Version: 2.8.22-1
+Homepage: https://rrthomas.github.io/enchant/
+Depends: enchant (= 2.8.22-1)
+Description: Static libraries for enchant
+Filename: ./enchant-static_2.8.22-1_aarch64.deb
+Size: 27544
+MD5sum: 5236aa74615efa010f7d20800ba93f2d
+SHA1: f145a8031384a602ebe31ba0d2d3e8fcfadf2f2d
+SHA256: e871946674a881f71e1715080797e3aa4ed85b959a93f2c31e3ff0c012ee42a2
+
+Package: enchant
+Architecture: aarch64
+Installed-Size: 324
+Maintainer: @termux
+Version: 2.8.22-1
+Homepage: https://rrthomas.github.io/enchant/
+Depends: aspell, glib, hunspell, libc++
+Description: Wraps a number of different spelling libraries and programs with a consistent interface
+Filename: ./enchant_2.8.22-1_aarch64.deb
+Size: 62316
+MD5sum: 011a21801d38e6da8654bb56826e5dcd
+SHA1: d80e4621ae7aa06564e728ecfa25d4f25a6cb154
+SHA256: 3fde082839be9c4861f1bbfcab394a16067290db2f75680a05d23a88ad553e65
+
 Package: fdupes
 Architecture: aarch64
 Installed-Size: 156
@@ -868,6 +909,20 @@ Size: 14461892
 MD5sum: edc907289972a9f1a9c7d102d8ac9c85
 SHA1: eaf80608e94971eb06f6585f98d28fd2bd0e2472
 SHA256: 0b77fc86ff2366d4b9e57f547126a3d0417665ca0e52307fffe3295725b14365
+
+Package: inshellisense
+Architecture: aarch64
+Installed-Size: 89888
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.1.2-1
+Homepage: https://github.com/microsoft/inshellisense
+Depends: nodejs | nodejs-lts
+Description: IDE style command line auto complete
+Filename: ./inshellisense_0.1.2-1_aarch64.deb
+Size: 6134128
+MD5sum: 89af08715397c45de552b2035c5a53a5
+SHA1: 523eaf8b04816321a970e5d34c39fc69eb4c5e5e
+SHA256: 6bee2d33d4e4f95395e9b23ca20c6278f8a3e999d458cd60643b09ffd202c95f
 
 Package: jna
 Architecture: aarch64
@@ -1577,6 +1632,20 @@ MD5sum: f16578f1efc22c1ebc71dc37c9321e34
 SHA1: 134a7882d2ce4d26769a3f7c18765e9a0830da72
 SHA256: 25dc4627d585a6f5e1a24762f6d77712e4edaaf4e3cc72da253cf599627db779
 
+Package: rust-analyzer
+Architecture: aarch64
+Installed-Size: 36316
+Maintainer: @termux
+Version: 20261214-1
+Homepage: https://rust-analyzer.github.io/
+Depends: rust-src
+Description: A Rust compiler front-end for IDEs
+Filename: ./rust-analyzer_20261214-1_aarch64.deb
+Size: 8292596
+MD5sum: f226c3828c635cf31d4ff6df5257fa25
+SHA1: f124845b349ab7ff32b42a75f70b2a22767cf1fc
+SHA256: db4be20c6102014fa2ec6437a20dbfd1c898326302e178fe6190f064aea35b27
+
 Package: samba
 Architecture: aarch64
 Installed-Size: 29208
@@ -1864,3 +1933,30 @@ Size: 17562068
 MD5sum: bf91e2f73a6b99fe2c416818a5e733b7
 SHA1: 4f255045ff52d3ecb6ae3b4813d1027b1f49ce96
 SHA256: fc5e7b9b3bf9c218be7f8f3bdfe86799cc33295edc07bd19a9d81d71542b4a63
+
+Package: yq
+Architecture: aarch64
+Installed-Size: 15356
+Maintainer: @termux
+Version: 4.55.1-1
+Homepage: https://mikefarah.gitbook.io/yq/
+Replaces: xpup
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+Filename: ./yq_4.55.1-1_aarch64.deb
+Size: 4202364
+MD5sum: bcc9d0cfb9caac034d8949c27307b0c3
+SHA1: 083d14462b010f2795a426fde84afb23cbcc4c54
+SHA256: 94b41fe02fd63ab46aa14c25798803a790636bea00928065f593496454841532
+
+Package: zls
+Architecture: aarch64
+Installed-Size: 2984
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.17.1-1
+Homepage: https://github.com/zigtools/zls
+Description: Zig language server
+Filename: ./zls_0.17.1-1_aarch64.deb
+Size: 1008056
+MD5sum: c041f6d2142f8679a1ef29355d130d47
+SHA1: 481326acba7b28da4045535049228614b560431d
+SHA256: a1cb0722abfb78cd7ad82897fba24c56dde65a827c85475edf198fb1d09f047f
