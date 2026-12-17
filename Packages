@@ -112,6 +112,20 @@ MD5sum: 05cb94841f01cbb16bfdbb685b8af938
 SHA1: 009f47c4898b55b1151321ea370b140de5d82cae
 SHA256: e8abfe66c2c24241b2f63a3de55f8f521507d27b829b8687525ff977da8507b3
 
+Package: ctranslate2
+Architecture: aarch64
+Installed-Size: 4472
+Maintainer: @termux
+Version: 4.9.3-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: libandroid-posix-semaphore, libopenblas, libc++, python
+Description: A fast inference engine for Transformer models
+Filename: ./ctranslate2_4.9.3-1_aarch64.deb
+Size: 822996
+MD5sum: a2640efd633078752c12f1880116fb1a
+SHA1: ffe99aed30dab5a3af765d274b02f7e18d167d7c
+SHA256: a85aa9daa3a0111465cf6231e27f248ee61f1bd6f90c72449da9da220085075e
+
 Package: dasel
 Architecture: aarch64
 Installed-Size: 12788
@@ -138,6 +152,20 @@ Size: 31578304
 MD5sum: 286b41c588d3b25b4d37f866434992bb
 SHA1: 471f4cb90c4fbb39523f969b1d301ed01fff3ec6
 SHA256: 1045bb3c226d5453820e4281b4d941f3dd4b1ae167a6664c834fd169795c6780
+
+Package: doggo
+Architecture: aarch64
+Installed-Size: 15804
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.5.0-1
+Homepage: https://github.com/mr-karan/doggo
+Depends: resolv-conf
+Description: Command-line DNS client for humans, supporting DoH, DoT, DoQ, and DNSCrypt
+Filename: ./doggo_1.5.0-1_aarch64.deb
+Size: 4157316
+MD5sum: 1599da8987010e6cdaef23bc796e3b45
+SHA1: 554b3f65ca7de4cf175cc8b7e584d670bd08453d
+SHA256: 979511083d5324d51926abd89ac89a2de721c31bef32abff9240aa2243c1bc75
 
 Package: dumbpipe
 Architecture: aarch64
@@ -338,6 +366,20 @@ MD5sum: 36df1128a78506c511c88b8f85006748
 SHA1: 56d0cfcd8e97f2ced967356c1fedc40caf474a95
 SHA256: 172e235c40cae131ef79d37c7c9eb894efd1e8e623d32342420a06ca2dc5c605
 
+Package: hugo
+Architecture: aarch64
+Installed-Size: 67224
+Maintainer: @termux
+Version: 0.172.3-1
+Homepage: https://gohugo.io/
+Depends: libc++
+Description: A fast and flexible static site generator
+Filename: ./hugo_0.172.3-1_aarch64.deb
+Size: 14461892
+MD5sum: edc907289972a9f1a9c7d102d8ac9c85
+SHA1: eaf80608e94971eb06f6585f98d28fd2bd0e2472
+SHA256: 0b77fc86ff2366d4b9e57f547126a3d0417665ca0e52307fffe3295725b14365
+
 Package: jna
 Architecture: aarch64
 Installed-Size: 600
@@ -480,6 +522,61 @@ Size: 19543228
 MD5sum: 160dfb88cdbcc59afa241b8ccc1c575d
 SHA1: 2cb52709b08f4e186aa3d49754525d309ac2dbf5
 SHA256: 2f2a55deef97ab1e83da942dcf0306903f8c0b2a935b04a3ba5fb0c5fd8b674f
+
+Package: libudev-zero-static
+Architecture: aarch64
+Installed-Size: 72
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.0.5-1
+Homepage: https://github.com/illiliti/libudev-zero
+Depends: libudev-zero (= 1.0.5-1)
+Description: Static libraries for libudev-zero
+Filename: ./libudev-zero-static_1.0.5-1_aarch64.deb
+Size: 9696
+MD5sum: 253fcd853404bcb006b6a9180f7ea242
+SHA1: 1a6d84d2bec0f7148a6777671d4e30b2351305f8
+SHA256: 4d92a3f3fe31135b8d1279a04e03f681c6117c29c19a30668a596cd1f78ffe29
+
+Package: libudev-zero
+Architecture: aarch64
+Installed-Size: 92
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.0.5-1
+Homepage: https://github.com/illiliti/libudev-zero
+Description: Daemonless drop-in replacement for libudev
+Filename: ./libudev-zero_1.0.5-1_aarch64.deb
+Size: 10840
+MD5sum: f90ef66e30b7a1c41209bb2ff43e5a07
+SHA1: c994381e5f12706622f8989e68a43f1cd563d334
+SHA256: ea9eab283ac47f85268fc97994e1650f5419bc77b932281eccb36b38c7095efb
+
+Package: libzmf-static
+Architecture: aarch64
+Installed-Size: 832
+Maintainer: @termux
+Version: 0.0.3-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libzmf
+Depends: libzmf (= 0.0.3-1)
+Description: Static libraries for libzmf
+Filename: ./libzmf-static_0.0.3-1_aarch64.deb
+Size: 93204
+MD5sum: 8fcf47da7f2675fb5b990c05ece675d6
+SHA1: 9d6de1a15c12ea7367bb2c5b7182ac020fce0422
+SHA256: 28c5c0db6ee730386a6d3633d788de154ccaa7508d6e45f2d39ae7b17e153edc
+
+Package: libzmf
+Architecture: aarch64
+Installed-Size: 328
+Maintainer: @termux
+Version: 0.0.3-1
+Homepage: https://wiki.documentfoundation.org/DLP/Libraries/libzmf
+Depends: libicu, libpng, librevenge, zlib
+Description: a library for import of Zoner drawing and bitmap files
+Filename: ./libzmf_0.0.3-1_aarch64.deb
+Size: 65296
+MD5sum: 141ad5c8695cd7a1c405294867936664
+SHA1: e659599127c3b291ff39a56e9f0b534b44062f64
+SHA256: 34d9d6f15dee8b032a4e625a02227ab3041076fe8899916906cf4634fa1fe6a3
 
 Package: luau
 Architecture: aarch64
@@ -743,6 +840,20 @@ Size: 30683284
 MD5sum: ba8478558a9d5071c7fe82c67f412b6d
 SHA1: b3379aedc7e539e863dd9081a0bedd2ad8cf89cf
 SHA256: fc94cf4902ca2d32b7e3edda8c8fa49be00d10db9de0590b3ca8f3be31848b82
+
+Package: python-ctranslate2
+Architecture: aarch64
+Installed-Size: 1648
+Maintainer: @termux
+Version: 4.9.3-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: python, python-numpy, python-pip, ctranslate2 (= 4.9.3-1)
+Description: Python bindings for CTranslate2
+Filename: ./python-ctranslate2_4.9.3-1_aarch64.deb
+Size: 278684
+MD5sum: 0bb1f7bef22642f3bd79cdf4005c251e
+SHA1: 8b3ef3d6b96b713481b6b416904a8fe3b66585d6
+SHA256: 50d7f8fdd6d93664ddd793f43f70f5117ff8690a4f967fb7dcef3697089b5d97
 
 Package: python-msal
 Architecture: all
