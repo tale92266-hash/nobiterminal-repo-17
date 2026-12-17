@@ -277,6 +277,19 @@ MD5sum: 286b41c588d3b25b4d37f866434992bb
 SHA1: 471f4cb90c4fbb39523f969b1d301ed01fff3ec6
 SHA256: 1045bb3c226d5453820e4281b4d941f3dd4b1ae167a6664c834fd169795c6780
 
+Package: doctl
+Architecture: aarch64
+Installed-Size: 40456
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.18.0-1
+Homepage: https://github.com/digitalocean/doctl
+Description: The official command line interface for the DigitalOcean API
+Filename: ./doctl_2.18.0-1_aarch64.deb
+Size: 9334484
+MD5sum: 112da0bdfb93b344aa82b6389d8c33ea
+SHA1: 9a787049ea52deab7775e159b206c17a1507862b
+SHA256: 65abac61aa36be2fc6493af4a0307908e9577b327ebd0be8a9395ba3b55b7dbd
+
 Package: doggo
 Architecture: aarch64
 Installed-Size: 15804
@@ -717,6 +730,20 @@ MD5sum: 41dbb753f9d4fbd969a36fa8b87586c4
 SHA1: b0e179cda0ac6982754a4ac893a99289baffe268
 SHA256: 4bd935b02428fcba55be8db21d3dc851640a26efaabc8d9d2c323c23998d74df
 
+Package: gifsicle
+Architecture: aarch64
+Installed-Size: 368
+Maintainer: @termux
+Version: 1.100-1
+Homepage: https://www.lcdf.org/gifsicle/
+Suggests: libx11
+Description: Tool for creating, editing, and getting information about GIF images and animations
+Filename: ./gifsicle_1.100-1_aarch64.deb
+Size: 116980
+MD5sum: 0ad53bd0aad4ecff991647a060b6bde8
+SHA1: 26a9e7ba2168a138955640c63531c551ef16eef9
+SHA256: 909f5c835feb3269cc5e11a850adfc7c402cd870d279c71ac4efb71b11e9ede6
+
 Package: git-annex
 Architecture: aarch64
 Installed-Size: 110204
@@ -772,6 +799,19 @@ Size: 9583284
 MD5sum: d1c3f010bfc71e7b9f36743fb37387f9
 SHA1: 0b9f369e14e0f86e90ea0988dffa143f9b3aeede
 SHA256: 405783aa15788cde291084680abc9b2841785d775d58c19192ef4aae1d10fe34
+
+Package: gojq
+Architecture: aarch64
+Installed-Size: 6220
+Maintainer: @termux
+Version: 0.12.21-1
+Homepage: https://github.com/itchyny/gojq
+Description: Pure Go implementation of jq
+Filename: ./gojq_0.12.21-1_aarch64.deb
+Size: 1675560
+MD5sum: 5ef071ee537c6c2a0a2bbd0b77fca238
+SHA1: 1cea70a05e92618defc9bde4aaa001c4d0d8db37
+SHA256: 2783533d21b1ba62127a1d34833975d0a8e2fa1c220d38489f715e8ffca9306d
 
 Package: hledger-ui
 Architecture: aarch64
@@ -842,6 +882,21 @@ Size: 230472
 MD5sum: f7879d06c675b9a4251c837d26a57bf0
 SHA1: a38bd318fd4bf58f0a52193c26122b12238d4346
 SHA256: 8ed4369f7d7f634a123a98fba8ba85131837bb7575fb8975dbd52fa91b6cdc73
+
+Package: lazygit
+Architecture: aarch64
+Installed-Size: 22728
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 0.68.0-1
+Homepage: https://github.com/jesseduffield/lazygit
+Recommends: git
+Suggests: diff-so-fancy
+Description: Simple terminal UI for git commands
+Filename: ./lazygit_0.68.0-1_aarch64.deb
+Size: 5287056
+MD5sum: e5ef96f0ed2e3eeef6d4e1a3b9039b41
+SHA1: a710d3b57e8631a93bb9582f5ece84c722adfdd8
+SHA256: 828da68212d38d845a15cf8a4c1fdf880245e5cebb9dd4e5b03469e6851a178c
 
 Package: lego
 Architecture: aarch64
@@ -1424,6 +1479,22 @@ Size: 35192
 MD5sum: 404926d2dfc2dea816afdf1254f366ee
 SHA1: 66ba23ad035ef9c27f9b6cec3620081cda587992
 SHA256: 7f6fe439bf44e3a09b2b3f2954fd04b44716c35350f2834d168b07e8e18ed993
+
+Package: proj
+Architecture: aarch64
+Installed-Size: 16904
+Maintainer: Henrik Grimler @Grimler91
+Version: 9.9.1-1
+Homepage: https://proj.org
+Breaks: proj-dev
+Depends: libc++, libsqlite, sqlite, libtiff, libcurl
+Replaces: proj-dev
+Description: Generic coordinate transformation software
+Filename: ./proj_9.9.1-1_aarch64.deb
+Size: 2593400
+MD5sum: 2988d57eca100bd421afcb59d78c4521
+SHA1: d59efa4003ee58f70f7ed0f18cb46b397b49a017
+SHA256: 191898937c161b0da078f9e9effdf506372479c0508c6cbcdb4d6616c1c18013
 
 Package: python-ctranslate2
 Architecture: aarch64
