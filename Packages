@@ -1436,6 +1436,37 @@ MD5sum: e9ee371d69e8f7293d65b19e86096cd3
 SHA1: 2e11251748ce680d1f7f41eb147d4b03099993a5
 SHA256: 2deb348b2e0cb9872cfda6057ae272bc8f54e7988784c8b4b70bad6a3761dacf
 
+Package: mosh-perl
+Architecture: all
+Installed-Size: 48
+Maintainer: @termux
+Version: 1.4.0-22
+Homepage: https://mosh.org
+Depends: perl, mosh (= 1.4.0-22)
+Conflicts: mosh (<< 1.3.2-37)
+Replaces: mosh (<< 1.3.2-37)
+Description: The mosh Perl script
+Filename: ./mosh-perl_1.4.0-22_all.deb
+Size: 6624
+MD5sum: e8a2a42b9e0e50ae0003f8e9231d3243
+SHA1: 1adf885519e60e5123222e5e08e747d56e61bf2b
+SHA256: 0ad22a82ba8b35eaead505c1604d0c4c2a90b84c65341745fd945e85224e8f26
+
+Package: mosh
+Architecture: aarch64
+Installed-Size: 752
+Maintainer: @termux
+Version: 1.4.0-22
+Homepage: https://mosh.org
+Depends: abseil-cpp, libandroid-support, libc++, libprotobuf, ncurses, openssl, openssh | dropbear
+Suggests: mosh-perl
+Description: Mobile shell that supports roaming and intelligent local echo
+Filename: ./mosh_1.4.0-22_aarch64.deb
+Size: 152984
+MD5sum: f3b9d217485ceff89094ce795a1b4851
+SHA1: d5a68685ec5606624edac1abb9acda5bb2a4c1aa
+SHA256: e49c4cee3e4f0887949cc4ccf407f6ddf99d46ea502c363a67eb8722e10741a3
+
 Package: mycli
 Architecture: aarch64
 Installed-Size: 2860
