@@ -249,6 +249,19 @@ MD5sum: 05cb94841f01cbb16bfdbb685b8af938
 SHA1: 009f47c4898b55b1151321ea370b140de5d82cae
 SHA256: e8abfe66c2c24241b2f63a3de55f8f521507d27b829b8687525ff977da8507b3
 
+Package: croc
+Architecture: aarch64
+Installed-Size: 23268
+Maintainer: @termux
+Version: 1:11.7.4-1
+Homepage: https://github.com/schollz/croc
+Description: Easily and securely send things from one computer to another
+Filename: ./croc_1:11.7.4-1_aarch64.deb
+Size: 5936616
+MD5sum: 0f29b56361f8e58b7906840fd7c2a34c
+SHA1: 7c7429688cbea32b773d932493a1e2e516531062
+SHA256: 33e85cba6285abe3c834559ad52da1d1c6023f083de5a7bc8708825ac500313e
+
 Package: ctranslate2
 Architecture: aarch64
 Installed-Size: 4472
@@ -1632,6 +1645,19 @@ MD5sum: f16578f1efc22c1ebc71dc37c9321e34
 SHA1: 134a7882d2ce4d26769a3f7c18765e9a0830da72
 SHA256: 25dc4627d585a6f5e1a24762f6d77712e4edaaf4e3cc72da253cf599627db779
 
+Package: railway-cli
+Architecture: aarch64
+Installed-Size: 21272
+Maintainer: @termux
+Version: 5.90.0-1
+Homepage: https://railway.com/
+Description: This is the command line interface for Railway
+Filename: ./railway-cli_5.90.0-1_aarch64.deb
+Size: 8543832
+MD5sum: 53d71bc2542517589083908deb1ecfc8
+SHA1: 142587444862af42f240d2eb7e073877ff6d7cc7
+SHA256: 9008620f1539b5f2902bc2c217c15c549f2af70f773323fbab0b204af6d5e710
+
 Package: rust-analyzer
 Architecture: aarch64
 Installed-Size: 36316
@@ -1699,6 +1725,19 @@ Size: 180512
 MD5sum: bdc814e7c90993800ce080808f33dc8b
 SHA1: 8c50459aba134017b101f6e240c038a2f2319cbe
 SHA256: bfcbb8fa82a6a9e9a5ef4a0a53f70b014fd5c710c6b817859384edaf17ac2aa2
+
+Package: storj-uplink
+Architecture: aarch64
+Installed-Size: 17256
+Maintainer: @termux
+Version: 1.168.0-1
+Homepage: https://github.com/storj/storj
+Description: Storj DCS Uplink CLI
+Filename: ./storj-uplink_1.168.0-1_aarch64.deb
+Size: 4319064
+MD5sum: 70686c5cf5ba6e17569fb468001a7b5f
+SHA1: 70a69ed80947968c991174c2bc5e9872d2840f9a
+SHA256: 364bda874e7c050f0e679cd374010e082817806e684abec1e8f10f9db3acf7b4
 
 Package: stylua
 Architecture: aarch64
@@ -1894,6 +1933,19 @@ MD5sum: 39f247bde9c0cbcaac9ab1db49b3a51e
 SHA1: 9393cfe293f130fc4924f56e236781d363dbd9a9
 SHA256: fa65b93397e8610a26cf5181ac5bbc6b01d94aa50e300d6897cb901a1986e1ef
 
+Package: vulkan-volk
+Architecture: aarch64
+Installed-Size: 1052
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/zeux/volk
+Description: Meta loader for Vulkan API
+Filename: ./vulkan-volk_1.4.370-1_aarch64.deb
+Size: 76196
+MD5sum: 4b83f05b5fd4cbc185b8d6c8b5a46b2e
+SHA1: b70e5f0f10d84bc70ba7f39f5374c3017f24a03f
+SHA256: e3a67d217b38faebbb8a94e7eabd703b9dfad2d8346c2b60fa6b5ea939bea3cd
+
 Package: wakatime-cli
 Architecture: aarch64
 Installed-Size: 22768
@@ -1919,6 +1971,106 @@ Size: 2599156
 MD5sum: 474183ef203338ceb694a2e18dae851e
 SHA1: e6755a0aa0f2352d4aa159d641dceef112eaf36e
 SHA256: 3a0938ca6138be5a03890e4f9c50ae2d0df2afd7b41063f175da178c53eae60d
+
+Package: weechat-lua-plugin
+Architecture: aarch64
+Installed-Size: 240
+Maintainer: @termux
+Version: 4.10.6-1
+Homepage: https://weechat.org/
+Depends: lua53, weechat (= 4.10.6-1)
+Description: WeeChat Lua Plugin
+Filename: ./weechat-lua-plugin_4.10.6-1_aarch64.deb
+Size: 40496
+MD5sum: 690f3ba49be4a496cca34e4eeef0240b
+SHA1: abf9641bb71ec37a28e7e0b94714a9d87a01faa5
+SHA256: 1f134c15abd17f7f2101fe29f6d947d178478d570748114ad060c9559f1d102e
+
+Package: weechat-perl-plugin
+Architecture: aarch64
+Installed-Size: 372
+Maintainer: @termux
+Version: 4.10.6-1
+Homepage: https://weechat.org/
+Depends: perl, weechat (= 4.10.6-1)
+Description: WeeChat Perl Plugin
+Filename: ./weechat-perl-plugin_4.10.6-1_aarch64.deb
+Size: 61888
+MD5sum: c57a6aecf8664ddeffb53e54ac94c782
+SHA1: b79d02a7bb846a89f664bd8224045129f121e9ab
+SHA256: 1d1a424c0ba6a252fda4269f73d2b91dff03073ce900a2bc496242f867e6c205
+
+Package: weechat-python-plugin
+Architecture: aarch64
+Installed-Size: 280
+Maintainer: @termux
+Version: 4.10.6-1
+Homepage: https://weechat.org/
+Depends: python, weechat (= 4.10.6-1)
+Description: WeeChat Python3 Plugin
+Filename: ./weechat-python-plugin_4.10.6-1_aarch64.deb
+Size: 43896
+MD5sum: 95c2c3815e1055c232dae54fd2ebb5b1
+SHA1: 8eb9ff1bcd51e15bf2be2b123384c84d35e9c4f1
+SHA256: 79a4e2c1fea78c14a9484b7f18e52f5a77da8e4d0739490b3434d8f037d67216
+
+Package: weechat-ruby-plugin
+Architecture: aarch64
+Installed-Size: 264
+Maintainer: @termux
+Version: 4.10.6-1
+Homepage: https://weechat.org/
+Depends: ruby, weechat (= 4.10.6-1)
+Description: WeeChat Ruby Plugin
+Filename: ./weechat-ruby-plugin_4.10.6-1_aarch64.deb
+Size: 46832
+MD5sum: 5cc77d383df3ef2a86a86bbdfc887747
+SHA1: 1d8c771834487ac67d7ccd4e15c576d1599fb41a
+SHA256: 7328e54a8cd452d2923c6a467ff0c09a7dfb7fa97ead8ffe34bebe45d36da571
+
+Package: weechat
+Architecture: aarch64
+Installed-Size: 3036
+Maintainer: @termux
+Version: 4.10.6-1
+Homepage: https://weechat.org/
+Breaks: weechat-dev
+Depends: libandroid-support, libcurl, libgcrypt, libgnutls, libiconv, ncurses, zlib, zstd
+Replaces: weechat-dev
+Description: Fast, light and extensible IRC chat client
+Filename: ./weechat_4.10.6-1_aarch64.deb
+Size: 806108
+MD5sum: b30e1fb4c873bf1243d2913cadb88a58
+SHA1: 630a4eb9229fd1c8b336033fd32d34060aaf3ca3
+SHA256: 59713a18574edc0c34aa03f81a00bf8153ab800744c92a686bdfd976ca9f10c5
+
+Package: xdelta3-static
+Architecture: aarch64
+Installed-Size: 128
+Maintainer: @termux
+Version: 3.3.0-1
+Homepage: https://github.com/jmacd/xdelta
+Depends: xdelta3 (= 3.3.0-1)
+Description: Static libraries for xdelta3
+Filename: ./xdelta3-static_3.3.0-1_aarch64.deb
+Size: 32472
+MD5sum: 3aee7615a7b47d20680d896cecdbc1d7
+SHA1: 4d1292f74c899ae6d827a84661710d3f6954a1a5
+SHA256: 58a980e001336d5bc155c66d4f4abf5d2a39c68bbf039d6ab8b480c33fe5d32c
+
+Package: xdelta3
+Architecture: aarch64
+Installed-Size: 384
+Maintainer: @termux
+Version: 3.3.0-1
+Homepage: https://github.com/jmacd/xdelta
+Depends: liblzma
+Description: xdelta3 - VCDIFF (RFC 3284) binary diff tool
+Filename: ./xdelta3_3.3.0-1_aarch64.deb
+Size: 110600
+MD5sum: acb5ee7099c69eb7c6dcb62e6f2a0ef3
+SHA1: 9aed85abbbd1cb0bcef21ebde91232661a7777ca
+SHA256: d4235ad223a0b024c0b5c36189834d5a365ea7bb5e74823c89bb91a628334864
 
 Package: yosys
 Architecture: aarch64
