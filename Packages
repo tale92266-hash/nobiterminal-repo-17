@@ -235,6 +235,20 @@ MD5sum: 5c5f1467e1596df427312fbf66878829
 SHA1: 2c25492836e4a3faf3ce021224c2b1b555210e44
 SHA256: bbdbfe3312f095d5b22b2ef670f7855392ac140c22a2ec5fbfa02f6acd7d6267
 
+Package: cmus
+Architecture: aarch64
+Installed-Size: 784
+Maintainer: @termux
+Version: 2.13.1-1
+Homepage: https://cmus.github.io/
+Depends: ffmpeg, libandroid-support, libflac, libiconv, libmad, libmodplug, libvorbis, libwavpack, ncurses, opusfile, pulseaudio, alsa-lib
+Description: Small, fast and powerful console music player
+Filename: ./cmus_2.13.1-1_aarch64.deb
+Size: 200136
+MD5sum: efdd96e93f3266e4d855f76e0216665b
+SHA1: 88fca1eb271ba39ff580b9357afed2411ace77fc
+SHA256: 84dbf83a5921ae9b838cd94ce19054aa070ad17daa674243efe74ee78ec588a3
+
 Package: cookcli
 Architecture: aarch64
 Installed-Size: 26676
