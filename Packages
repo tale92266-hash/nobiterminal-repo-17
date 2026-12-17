@@ -2282,3 +2282,17 @@ Size: 1008056
 MD5sum: c041f6d2142f8679a1ef29355d130d47
 SHA1: 481326acba7b28da4045535049228614b560431d
 SHA256: a1cb0722abfb78cd7ad82897fba24c56dde65a827c85475edf198fb1d09f047f
+
+Package: znc
+Architecture: aarch64
+Installed-Size: 8824
+Maintainer: @termux
+Version: 1.10.3-3
+Homepage: https://znc.in/
+Depends: libc++, libicu, libsasl, openssl, zlib
+Description: An advanced IRC bouncer
+Filename: ./znc_1.10.3-3_aarch64.deb
+Size: 1608060
+MD5sum: 62efe2941a8415dca49613817b9fc4b5
+SHA1: c6c58889125b455723c573261f5f3a2619e02451
+SHA256: 3e00aed7081855c61dfd4ffe13e173e3c1b61ab92f0a25e368191cc258883f0a
