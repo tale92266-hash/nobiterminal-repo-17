@@ -867,6 +867,20 @@ MD5sum: 5ef071ee537c6c2a0a2bbd0b77fca238
 SHA1: 1cea70a05e92618defc9bde4aaa001c4d0d8db37
 SHA256: 2783533d21b1ba62127a1d34833975d0a8e2fa1c220d38489f715e8ffca9306d
 
+Package: groonga
+Architecture: aarch64
+Installed-Size: 38208
+Maintainer: @termux
+Version: 16.2.0-1
+Homepage: https://github.com/groonga/groonga/
+Depends: libandroid-execinfo, libarrow-cpp, libc++, liblz4, libstemmer, onigmo, simdjson, xxhash, zlib, zstd
+Description: An embeddable fulltext search engine
+Filename: ./groonga_16.2.0-1_aarch64.deb
+Size: 4077208
+MD5sum: f87d22f92808f63e9275e9214d892d8a
+SHA1: e4b558df05827edb5a9d20774bfadc7d6faeb41d
+SHA256: 7c8c93734a11d919719d51d3538bf3347e9b060f54966cc3ac8bb753a8a1545f
+
 Package: hledger-ui
 Architecture: aarch64
 Installed-Size: 60796
