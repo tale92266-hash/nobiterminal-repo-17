@@ -614,6 +614,67 @@ MD5sum: 7e1bb4e3ccb7a933a51ed53451659229
 SHA1: eec896f780c67d4f2c79be52fe9a35f2eaf19fd3
 SHA256: 84c910977821a83da62331ff71b48aac05dddd84553fb0ec2fedd9bf96cc85b8
 
+Package: openssl-static
+Architecture: aarch64
+Installed-Size: 12420
+Maintainer: @termux
+Version: 1:4.1.1-1
+Homepage: https://www.openssl.org/
+Depends: openssl (= 1:4.1.1-1)
+Description: Static libraries for openssl
+Filename: ./openssl-static_1:4.1.1-1_aarch64.deb
+Size: 2719332
+MD5sum: de03ad1936c3c8dd4bcd75c2fd4a5ea4
+SHA1: d2bd29486289884371e5e37cb40ca0da3e100c64
+SHA256: 4f5f12e6893dbf8dd24e65f504a855a22325ff44570d26d72d6b0b36af2d8810
+
+Package: openssl-tool
+Architecture: aarch64
+Installed-Size: 992
+Maintainer: @termux
+Version: 1:4.1.1-1
+Homepage: https://www.openssl.org/
+Depends: openssl (= 1:4.1.1-1)
+Description: The openssl command line cryptographic tool
+Filename: ./openssl-tool_1:4.1.1-1_aarch64.deb
+Size: 284320
+MD5sum: 3dba413a133c56c3e5ec2e8ab9f06a0c
+SHA1: 54b77444fbd6b478b036e7d030a1725e7ac745b3
+SHA256: de448210ae8f81ac8b8c1445700e5d3d49ef2bdbac33d36233e29e24ed7d2ad3
+
+Package: openssl3
+Architecture: aarch64
+Installed-Size: 8540
+Maintainer: @termux
+Version: 3.6.5-1
+Homepage: https://www.openssl.org/
+Depends: ca-certificates, zlib
+Replaces: openssl (<< 1:4.1.1)
+Description: OpenSSL 3.x libraries for programs not yet using OpenSSL 4
+Filename: ./openssl3_3.6.5-1_aarch64.deb
+Size: 2483140
+MD5sum: 97d2ac825173ce4d8825cff1ec2c0fca
+SHA1: 1b6a948f5adb9fce169a7e8626454dceb03e31ba
+SHA256: 482b1c21048e2b9d267bbe38cc3421ed01f300917b9e3c1249de954355ebac5e
+
+Package: openssl
+Architecture: aarch64
+Installed-Size: 8792
+Maintainer: @termux
+Version: 1:4.1.1-1
+Homepage: https://www.openssl.org/
+Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
+Pre-Depends: openssl3
+Depends: ca-certificates, openssl3, zlib
+Conflicts: libcurl (<< 7.61.0-1)
+Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
+Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+Filename: ./openssl_1:4.1.1-1_aarch64.deb
+Size: 2538320
+MD5sum: 258476c18c3c5d2e239d588ea9d39a61
+SHA1: 66c8a9954326a477bb1e65d2a2ea168478fb3f2f
+SHA256: 692ad635149b7eeb339f48f9e007a47f142eab84c27cd29fe91fdd1faa0bd0cb
+
 Package: pandoc
 Architecture: aarch64
 Installed-Size: 270548
