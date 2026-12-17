@@ -1265,6 +1265,35 @@ MD5sum: a931e6c507e0643f41154a26fd49fb64
 SHA1: 5b45a577d455a8081526fcc67d9fa3d0e486e95f
 SHA256: e1f7ea48711a80c179e0297ba99f16d58207ae6371eb4da4aace71d516acb0e9
 
+Package: valgrind-static
+Architecture: aarch64
+Installed-Size: 33160
+Maintainer: @termux
+Version: 3.28.1-1
+Homepage: https://valgrind.org/
+Depends: valgrind (= 3.28.1-1)
+Description: Static libraries for valgrind
+Filename: ./valgrind-static_3.28.1-1_aarch64.deb
+Size: 5451776
+MD5sum: 37354ac32a7768e94451527b1b428106
+SHA1: 29176315721c981bcccba1df466c8c18b9a9b1e4
+SHA256: 7ddd28938cd3c95feaca9e39b787e7b546a6d267419a8edffd7dc9debd7a51e4
+
+Package: valgrind
+Architecture: aarch64
+Installed-Size: 23184
+Maintainer: @termux
+Version: 3.28.1-1
+Homepage: https://valgrind.org/
+Breaks: valgrind-dev
+Replaces: valgrind-dev
+Description: Instrumentation framework for building dynamic analysis tools
+Filename: ./valgrind_3.28.1-1_aarch64.deb
+Size: 2826448
+MD5sum: 4938f44f148c419adaa0a1067b7da7c5
+SHA1: ea86777dbf5dc64c7c65a25508d7cb602d08fa0d
+SHA256: 6fd9f436f37737d171e448087039a854c0eddc81849cda8d4fd598132998f43b
+
 Package: vulkan-loader-generic
 Architecture: aarch64
 Installed-Size: 660
