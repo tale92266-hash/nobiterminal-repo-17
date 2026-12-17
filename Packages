@@ -26,6 +26,20 @@ MD5sum: 1e0687f5c2c30dfc2999da850d935f6f
 SHA1: d3c693f3c83cf39ab012a98518d1349994045827
 SHA256: 6ab6b26273c7497bf357d0b6c5259bf21223a70cb2df7448baadfed1ad32f371
 
+Package: aspnetcore-runtime-9.0
+Architecture: aarch64
+Installed-Size: 10896
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-9.0
+Description: ASP.NET Core 9.0 Runtime
+Filename: ./aspnetcore-runtime-9.0_9.0.23-3_aarch64.deb
+Size: 2802320
+MD5sum: 57dbe05f0584d7acbf1ba603588c78dd
+SHA1: a545abd3c977025c57467c14e3ea552abb6d70ac
+SHA256: 2f33cbef580bc9e0a0737aa672970ab650acd8ac0cbd52b56109668cdfae6bd1
+
 Package: aspnetcore-runtime-dbg-11.0
 Architecture: aarch64
 Installed-Size: 5928
@@ -40,6 +54,20 @@ MD5sum: 0f7a1f7e2c80665f78c5a559a5e07fbc
 SHA1: 8e49e47cc1adc84628352d58b8d43a4187442fe3
 SHA256: 958981cd4af9f81781e512cd15460a6d3b3bf2409a698a617375dc9f1f8284f8
 
+Package: aspnetcore-runtime-dbg-9.0
+Architecture: aarch64
+Installed-Size: 5648
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-9.0
+Description: ASP.NET Core 9.0 Runtime Managed Debug Symbols
+Filename: ./aspnetcore-runtime-dbg-9.0_9.0.23-3_aarch64.deb
+Size: 1506960
+MD5sum: dac72da1ed7950b96c6beb36c638b7d9
+SHA1: 4de8655d9d30f62783eefafa281fb48b842d30de
+SHA256: 5362f2db46ea54cafad2c87409f3d26c2d89461f8f5d05ba4eeafa5d8ab22f9b
+
 Package: aspnetcore-targeting-pack-11.0
 Architecture: aarch64
 Installed-Size: 48392
@@ -53,6 +81,20 @@ Size: 3475164
 MD5sum: 1aa4af1862dc4a360acd411ade00e320
 SHA1: de74e99ca2234f10b0565d7b0ac292fa77f78e49
 SHA256: b15371e6178bf8e01ff4dfe95bcf639c82a8c249903dd855e09f2debfa19d4fa
+
+Package: aspnetcore-targeting-pack-9.0
+Architecture: aarch64
+Installed-Size: 15768
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: ASP.NET Core 9.0 Targeting Pack
+Filename: ./aspnetcore-targeting-pack-9.0_9.0.23-3_aarch64.deb
+Size: 1740820
+MD5sum: d3f2bd4eb19a78e01bc3a5e38efd5b6f
+SHA1: 821effbd79bd704309712df63a6ff5c06cc0bb26
+SHA256: 712b702930a9c708f11c0403bf1f1b4cd10afee51570ed3d1fc84d36da9adf3a
 
 Package: atuin
 Architecture: aarch64
@@ -235,6 +277,19 @@ MD5sum: 8ab2d700a7a4da75debc77f13d13f258
 SHA1: a787109eb1e8d218ddf5bf23b7f2fabe271c7172
 SHA256: 3b13a7aa7f3b1ddd76ff9da2794e38bf58010638c308b6794d3239e053bf3d19
 
+Package: dotnet-apphost-pack-9.0
+Architecture: aarch64
+Installed-Size: 2828
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Description: .NET 9.0 Targeting Pack
+Filename: ./dotnet-apphost-pack-9.0_9.0.23-3_aarch64.deb
+Size: 414756
+MD5sum: 78c194322d4b197fe423ad123f7951e5
+SHA1: 71cc496fb38e4c544835698632199dce6bac4e42
+SHA256: 87f36a63f426d5ad908b03ef23105855ab8d9dd32f93a3571cddf622cf68965c
+
 Package: dotnet-host-11.0
 Architecture: aarch64
 Installed-Size: 556
@@ -248,6 +303,20 @@ Size: 173912
 MD5sum: 5c98d5c9845ad570ab305b770a3e3818
 SHA1: 526469b57094c1dd68fd15f44ceca994d8ea5dc6
 SHA256: 4657ab90917e347f94f9ad95252ac795768d6140a6da355b4f83dd8c38e2df86
+
+Package: dotnet-host-9.0
+Architecture: aarch64
+Installed-Size: 768
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Conflicts: dotnet-host-8.0
+Description: .NET 9.0 Host
+Filename: ./dotnet-host-9.0_9.0.23-3_aarch64.deb
+Size: 228736
+MD5sum: d4e5b19a09658f1950753a772e0fcf44
+SHA1: 176df7bd8827f20bdbe867cf2d5c6fb1579e93ed
+SHA256: 5f4484ddb472e5c69f80030283850f2d496f2128053c01b7e989646c14ead798
 
 Package: dotnet-hostfxr-11.0
 Architecture: aarch64
@@ -263,6 +332,20 @@ MD5sum: ff1e27da3c076179bba4b404ccf5dcb4
 SHA1: 4a4f128df636eac11bf36a530b4401c1091c4c78
 SHA256: 0c43bfab8503cf5afb67157e75c2c084bf7565db735df12e7870dcef3ecddf76
 
+Package: dotnet-hostfxr-9.0
+Architecture: aarch64
+Installed-Size: 888
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 9.0 Host Resolver
+Filename: ./dotnet-hostfxr-9.0_9.0.23-3_aarch64.deb
+Size: 221256
+MD5sum: 5dc25905bf4cd2764a4f99f0afbe7bf4
+SHA1: 5b0fb7baebb5c5d4899dddfa2a7d588089ba4082
+SHA256: 7710a86e34ecdcb76eb23319a930c0733fcbe045c5b44c5762dab6ca60796e9e
+
 Package: dotnet-runtime-11.0
 Architecture: aarch64
 Installed-Size: 88672
@@ -276,6 +359,20 @@ Size: 22658904
 MD5sum: e4ff3e9f09623a3129057814b641c966
 SHA1: b181beb0a4968155a8fec38e6afec7f83ff9893a
 SHA256: 8bfca57410fa28e4bbf0c5ad294dd20f6c87c9722ec985ce5b207573c3d748c8
+
+Package: dotnet-runtime-9.0
+Architecture: aarch64
+Installed-Size: 33492
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-hostfxr-9.0, libicu, openssl, zlib
+Description: .NET 9.0 Runtime
+Filename: ./dotnet-runtime-9.0_9.0.23-3_aarch64.deb
+Size: 8389456
+MD5sum: 914f554230953f8422e5773a6c01b287
+SHA1: d82d61e01ea4b310242aaf103d76a2c2982900e5
+SHA256: 6416026da905e21be22b206e21e451d1d22ac2591b023c8bc8f76c4c3b870dc2
 
 Package: dotnet-runtime-dbg-11.0
 Architecture: aarch64
@@ -291,6 +388,20 @@ MD5sum: 6ce25d95fbe085adb82fdb7c18b0d951
 SHA1: e09e79ec9e95b19a2c8f35da14f5bfe65a747263
 SHA256: 27ad5694f97d2b05fd651a963c7d60b78509b213b6428b26326bff91bad316a8
 
+Package: dotnet-runtime-dbg-9.0
+Architecture: aarch64
+Installed-Size: 8608
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-9.0
+Description: .NET 9.0 Runtime Managed Debug Symbols
+Filename: ./dotnet-runtime-dbg-9.0_9.0.23-3_aarch64.deb
+Size: 2790228
+MD5sum: 55e98222f1f44940f176f285c3f02aeb
+SHA1: 515e69187591b55510cfb0632f2860b8784261f8
+SHA256: 951b0077436b9388d4ad9ea05ffa1476b0c5cae325d786068462745eb415cdf0
+
 Package: dotnet-sdk-dbg-11.0
 Architecture: aarch64
 Installed-Size: 10456
@@ -304,6 +415,20 @@ Size: 3347996
 MD5sum: d409d652b1e4eaaa483681392dd9ff2f
 SHA1: 94c1417440b945894b606323946fe6a60083ac6c
 SHA256: 9cc6f66049d28aa4be71dae2ebb0b22bc55cdc2551731b372aace16be17427e3
+
+Package: dotnet-sdk-dbg-9.0
+Architecture: aarch64
+Installed-Size: 47952
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-sdk-9.0
+Description: .NET 9.0 SDK Managed Debug Symbols
+Filename: ./dotnet-sdk-dbg-9.0_9.0.23-3_aarch64.deb
+Size: 15661780
+MD5sum: b23cd96dec3a331ee930403aa19c75ae
+SHA1: 709cd9004a557c9b87d702064187096420608a0d
+SHA256: fbdd3080ea7e94693de5c8b06511e8a5defee66a7473a9f35a5c4a59d5e9974c
 
 Package: dotnet-targeting-pack-11.0
 Architecture: aarch64
@@ -319,6 +444,20 @@ MD5sum: bcff4b83069804ac7748885e89c8a995
 SHA1: eafd392644d3bff563e273cae7d8f4656fd5fc8b
 SHA256: f6f6115b075d09ea5583db4ae28dc3a3ff0c5800ef81024425f8b827c2a87ae1
 
+Package: dotnet-targeting-pack-9.0
+Architecture: aarch64
+Installed-Size: 38564
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 9.0 Targeting Pack
+Filename: ./dotnet-targeting-pack-9.0_9.0.23-3_aarch64.deb
+Size: 2881996
+MD5sum: ce2252abfa1556bd90eee4f92948c7f7
+SHA1: a88ecaa091acdbdeefa3d6483838abab310569ca
+SHA256: 4bb9c13a237506068cc8d2eb97f2acafde557bcb5863b2eed79e41148f491669
+
 Package: dotnet-templates-11.0
 Architecture: aarch64
 Installed-Size: 10428
@@ -332,6 +471,20 @@ Size: 3026724
 MD5sum: 8677b95d12b046504f64134c85dc5dd7
 SHA1: 09b2ea464da10b2bf2e1889c202b712d22afb77a
 SHA256: 96a54e53d4099bb22f36d1d188536237eae9bff7f41baa9188cd361cabe46544
+
+Package: dotnet-templates-9.0
+Architecture: aarch64
+Installed-Size: 9988
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 9.0 Templates
+Filename: ./dotnet-templates-9.0_9.0.23-3_aarch64.deb
+Size: 2720352
+MD5sum: 3e12b55b8461d6e3b15cf858638b56e1
+SHA1: 18a0d168f607cda0824a8b313eb131cf50945d0a
+SHA256: a9d9710940004bf490b58b4f50076794eb0fc0a9e8facb5c7a7da85335c9686d
 
 Package: dotnet11.0
 Architecture: aarch64
@@ -348,6 +501,22 @@ Size: 1996
 MD5sum: 2e53c0de8f52f233408f882f2d7ecb5b
 SHA1: 7688d3e93ddeb8abfddf08a738f9a083e2cc36d2
 SHA256: 6d49e9362d4cd301aa80ccb883c11fd9502c14578a31cecbfda4d608283d967f
+
+Package: dotnet9.0
+Architecture: aarch64
+Installed-Size: 40
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-9.0, dotnet-host, dotnet-runtime-9.0
+Conflicts: dotnet8.0
+Suggests: dotnet-sdk-9.0
+Description: .NET 9.0
+Filename: ./dotnet9.0_9.0.23-3_aarch64.deb
+Size: 1556
+MD5sum: 6b0a17666cd6c2c3908f9b91f0bdb719
+SHA1: d12890c2137be3eab363907434b556cc2b1a51be
+SHA256: 0d6ef30bb7587121dbef8c61a902e0f78a0be2c70c25fb4e9f38ba252d69b4c1
 
 Package: dua
 Architecture: aarch64
@@ -988,6 +1157,21 @@ Size: 6290064
 MD5sum: dd183678d8acbd27ad857043107fb019
 SHA1: 1b55f7801909fd05b3ae4c32c3deb6da0b3f396a
 SHA256: b7ec374fcab98cd5f81345fdea129dbba831498d18645e100789ca0600c4fc46
+
+Package: netstandard-targeting-pack-2.1-9.0
+Architecture: aarch64
+Installed-Size: 18480
+Maintainer: @truboxl
+Version: 9.0.23-3
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Conflicts: netstandard-targeting-pack-2.1-8.0
+Description: NETStandard.Library 2.1 Targeting Pack (.NET 9.0)
+Filename: ./netstandard-targeting-pack-2.1-9.0_9.0.23-3_aarch64.deb
+Size: 1318060
+MD5sum: 3dbdbbf58f141e875711e05b27f3c9ec
+SHA1: 5fb9e7b2113ace21f044e0e4dab079b875b5002b
+SHA256: 158554da9b078b28926957cfd4060d05cd1f639bf3f7fc9f01d06429b3b2a0d7
 
 Package: ollama-backend-vulkan
 Architecture: aarch64
