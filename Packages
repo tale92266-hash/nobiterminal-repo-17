@@ -96,6 +96,19 @@ MD5sum: 4a69030bef3f7db25a16b8a16b58c07e
 SHA1: cfa59296b290172debbc61b7ccff8fd15a206c1d
 SHA256: 758ef2f24a73a2f6b211081e6d417e90e4475fc531f651339122c7ddcf733bce
 
+Package: broot
+Architecture: aarch64
+Installed-Size: 12820
+Maintainer: @termux
+Version: 1.63.0-1
+Homepage: https://github.com/Canop/broot
+Description: A better way to navigate directories
+Filename: ./broot_1.63.0-1_aarch64.deb
+Size: 4536192
+MD5sum: 7da874ee50fe57d485e87830cd7f1746
+SHA1: 3ff9e2112ca863b7c93bcc360249def4f367feb6
+SHA256: ee160527048ddd1747ec98f9a756ab208d44961d3759c3b1e335fa61a81ba414
+
 Package: clvk
 Architecture: aarch64
 Installed-Size: 92152
@@ -335,6 +348,19 @@ Size: 1996
 MD5sum: 2e53c0de8f52f233408f882f2d7ecb5b
 SHA1: 7688d3e93ddeb8abfddf08a738f9a083e2cc36d2
 SHA256: 6d49e9362d4cd301aa80ccb883c11fd9502c14578a31cecbfda4d608283d967f
+
+Package: dua
+Architecture: aarch64
+Installed-Size: 4652
+Maintainer: @termux
+Version: 3.2.0-1
+Homepage: https://github.com/Byron/dua-cli
+Description: View disk space usage and delete unwanted data, fast
+Filename: ./dua_3.2.0-1_aarch64.deb
+Size: 1502060
+MD5sum: 76b68113c87f25d48de146b248a43d3f
+SHA1: da1f3347cba7e97f6f59ef0c999ea1587ed5c39d
+SHA256: 67e05a7dabfa0b121903626a282a7230bcc874ba61b598d04e231a9d18203c4d
 
 Package: dumbpipe
 Architecture: aarch64
@@ -588,6 +614,19 @@ Size: 13922380
 MD5sum: 212b00f11d908ebf3575d03f8af0603b
 SHA1: e4e1eed9b646060e2086ae9b3b17900affd4691e
 SHA256: 38585a8ce2ceeb262468d2c78265da5e6fa23f66cca8aeb0ac3136139e8ecfea
+
+Package: lego
+Architecture: aarch64
+Installed-Size: 72276
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.10.3-1
+Homepage: https://github.com/go-acme/lego
+Description: Let's Encrypt/ACME client and library written in Go
+Filename: ./lego_5.10.3-1_aarch64.deb
+Size: 13895180
+MD5sum: b76facd06d35758627b85027a66bbc9c
+SHA1: 8b1282e4856c13987d57d7decf6ec3be403c7ece
+SHA256: 167f3c46fd2ba5aea6f57b32d52a44bd34e4d078e7504e6d7167aa3b05f66412
 
 Package: libandroid-stub
 Architecture: aarch64
