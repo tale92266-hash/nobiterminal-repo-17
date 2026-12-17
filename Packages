@@ -1485,6 +1485,20 @@ MD5sum: 3dbdbbf58f141e875711e05b27f3c9ec
 SHA1: 5fb9e7b2113ace21f044e0e4dab079b875b5002b
 SHA256: 158554da9b078b28926957cfd4060d05cd1f639bf3f7fc9f01d06429b3b2a0d7
 
+Package: oci-cli
+Architecture: aarch64
+Installed-Size: 69036
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 3.99.0-1
+Homepage: https://github.com/oracle/oci-cli
+Depends: python, python-pip, python-cryptography, python-crc32c
+Description: Command line interface for Oracle Cloud Infrastructure
+Filename: ./oci-cli_3.99.0-1_aarch64.deb
+Size: 2130136
+MD5sum: 1111885e7320e2fa48093fd032904f47
+SHA1: 5a4861fe5fc3cc3c2e8f9123b5ae8ff8c075a93e
+SHA256: d4cb63e729b73e19dd266f88895c86d3e1e54e991d67bdc532f142851bde1f6e
+
 Package: ollama-backend-vulkan
 Architecture: aarch64
 Installed-Size: 25744
