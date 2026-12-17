@@ -110,6 +110,19 @@ MD5sum: e01666b1e4b2cc551e2fa326ce9f0e37
 SHA1: f7b49eacf47bd36a2223b797a91fee7b7cb4f6af
 SHA256: 18331df2110d7fa2cdb46d8516eb68218b8cc641c8824582ca9c28764c0821df
 
+Package: bacon
+Architecture: aarch64
+Installed-Size: 5632
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 3.27.0-1
+Homepage: https://dystroy.org/bacon
+Description: A background code checker for Rust, designed for minimal interaction
+Filename: ./bacon_3.27.0-1_aarch64.deb
+Size: 1745212
+MD5sum: 13ab2bded54f799f2702ef74c284156b
+SHA1: 364ef3ee984e82c0b3fbf97d2f4a0d9f7bc4d451
+SHA256: 6e0ba7ad3587cffcbbff217dc717d514a312f2704097a14771d998ba842203c5
+
 Package: bazel
 Architecture: aarch64
 Installed-Size: 85532
@@ -194,6 +207,20 @@ Size: 11211700
 MD5sum: 5c5f1467e1596df427312fbf66878829
 SHA1: 2c25492836e4a3faf3ce021224c2b1b555210e44
 SHA256: bbdbfe3312f095d5b22b2ef670f7855392ac140c22a2ec5fbfa02f6acd7d6267
+
+Package: cookcli
+Architecture: aarch64
+Installed-Size: 26676
+Maintainer: @termux
+Version: 0.43.0-1
+Homepage: https://cooklang.org
+Depends: openssl
+Description: A suite of tools to create shopping lists and maintain food recipes
+Filename: ./cookcli_0.43.0-1_aarch64.deb
+Size: 9228288
+MD5sum: d38fa91060b5eae9ec2d2b3db3cc1e0b
+SHA1: 58a81ea17d046be95c3458b466eb4173d2217f77
+SHA256: 064686540248b32a766998bad097aaff000cf3a9ec02e262ce2ae89c092604bc
 
 Package: cppcheck
 Architecture: aarch64
@@ -912,6 +939,22 @@ MD5sum: 0dadc8c86034e8b9c1144707aac86391
 SHA1: a57c470891149a09b2c65b1e860fdd34e009f382
 SHA256: 526173727b406ca22a322bbcc1e5149126763fa3fa901cc6904363623163c6e3
 
+Package: libgit2
+Architecture: aarch64
+Installed-Size: 3732
+Maintainer: @termux
+Version: 1.9.8-1
+Homepage: https://libgit2.org/
+Breaks: libgit2-dev
+Depends: libssh2, openssl, pcre2, zlib
+Replaces: libgit2-dev
+Description: C library implementing Git core methods
+Filename: ./libgit2_1.9.8-1_aarch64.deb
+Size: 727692
+MD5sum: 400db6aa3a47ebb0d968e0a80b0ecdad
+SHA1: 426875b3882b1d366d485a730ee23d561ac794ae
+SHA256: 2053d9d4e55938f65825e3da72ef54b08f3678ca68994a97ed93a851c89875eb
+
 Package: libglvnd-dev
 Architecture: all
 Installed-Size: 2348
@@ -960,6 +1003,22 @@ Size: 5912660
 MD5sum: 1de7f2b9b1069a3405aeeacf7d92847b
 SHA1: 373d371106f6c65e003febf8bd96b593dbf3d5e4
 SHA256: d7e8312b0c7ac8e61d3e6195299321e839e5d1d847d2c18f05229aaa098d9861
+
+Package: librsvg
+Architecture: aarch64
+Installed-Size: 12492
+Maintainer: @termux
+Version: 2.63.5-1
+Homepage: https://gitlab.gnome.org/GNOME/librsvg
+Breaks: librsvg-dev
+Depends: fontconfig, freetype, gdk-pixbuf, glib, harfbuzz, libcairo, libdav1d, libpng, libxml2, pango
+Replaces: librsvg-dev
+Description: Library to render SVG files using cairo
+Filename: ./librsvg_2.63.5-1_aarch64.deb
+Size: 2168324
+MD5sum: f741e870f17165bb1f0927936337cac6
+SHA1: 04043a536975b17435cd05b8baece54452445b3e
+SHA256: 0ebf86c876610cc64a476d4ead9017d99089cd614389f2d59d2824a4ee00425b
 
 Package: librusty-v8
 Architecture: aarch64
@@ -1323,6 +1382,49 @@ MD5sum: ba8478558a9d5071c7fe82c67f412b6d
 SHA1: b3379aedc7e539e863dd9081a0bedd2ad8cf89cf
 SHA256: fc94cf4902ca2d32b7e3edda8c8fa49be00d10db9de0590b3ca8f3be31848b82
 
+Package: pcre2-static
+Architecture: aarch64
+Installed-Size: 1852
+Maintainer: @termux
+Version: 10.50-1
+Homepage: https://pcre2project.github.io/pcre2/
+Depends: pcre2 (= 10.50-1)
+Description: Static libraries for pcre2
+Filename: ./pcre2-static_10.50-1_aarch64.deb
+Size: 379828
+MD5sum: f40bafe2fbd62303ae252be0caccf6ff
+SHA1: 6b5f94cd41d54fd2401de188e1729ebd19437a85
+SHA256: a0ea9a5eae32b12706baa775764abe0609107852e9ad0ad04b0d9d5dae794b14
+
+Package: pcre2
+Architecture: aarch64
+Installed-Size: 5652
+Maintainer: @termux
+Version: 10.50-1
+Homepage: https://pcre2project.github.io/pcre2/
+Breaks: pcre2-dev
+Replaces: pcre2-dev
+Description: Perl 5 compatible regular expression library
+Filename: ./pcre2_10.50-1_aarch64.deb
+Size: 1096052
+MD5sum: 7fc593c210d2205e6d87925ec2ff0c43
+SHA1: c44b3931c8dba5e29b5b806531e5b48e8afc47be
+SHA256: 8dad289df2c86ad27f08a5df5bfe95a500f976e8ad46da6257d26a66dbe44163
+
+Package: pcre2grep
+Architecture: aarch64
+Installed-Size: 108
+Maintainer: @termux
+Version: 10.50-1
+Homepage: https://pcre2project.github.io/pcre2/
+Depends: pcre2 (= 10.50-1)
+Description: A grep with Perl-compatible regular expressions
+Filename: ./pcre2grep_10.50-1_aarch64.deb
+Size: 35192
+MD5sum: 404926d2dfc2dea816afdf1254f366ee
+SHA1: 66ba23ad035ef9c27f9b6cec3620081cda587992
+SHA256: 7f6fe439bf44e3a09b2b3f2954fd04b44716c35350f2834d168b07e8e18ed993
+
 Package: python-ctranslate2
 Architecture: aarch64
 Installed-Size: 1648
@@ -1444,6 +1546,19 @@ Size: 10606196
 MD5sum: b44b50ef5182749258d66bf69860efd6
 SHA1: b6817832950c0150c6120cf05706e2a845e9a951
 SHA256: 1d3dcdde6e97532ae4b88fb74040edacd3cd121307480f06da474b584dc2888e
+
+Package: spirv-headers
+Architecture: all
+Installed-Size: 4000
+Maintainer: @termux
+Version: 1.4.370.0-1
+Homepage: https://github.com/KhronosGroup/SPIRV-Headers
+Description: SPIR-V Headers
+Filename: ./spirv-headers_1.4.370.0-1_all.deb
+Size: 180512
+MD5sum: bdc814e7c90993800ce080808f33dc8b
+SHA1: 8c50459aba134017b101f6e240c038a2f2319cbe
+SHA256: bfcbb8fa82a6a9e9a5ef4a0a53f70b014fd5c710c6b817859384edaf17ac2aa2
 
 Package: stylua
 Architecture: aarch64
@@ -1638,6 +1753,19 @@ Size: 5088124
 MD5sum: 39f247bde9c0cbcaac9ab1db49b3a51e
 SHA1: 9393cfe293f130fc4924f56e236781d363dbd9a9
 SHA256: fa65b93397e8610a26cf5181ac5bbc6b01d94aa50e300d6897cb901a1986e1ef
+
+Package: wakatime-cli
+Architecture: aarch64
+Installed-Size: 22768
+Maintainer: @termux
+Version: 2.28.5-1
+Homepage: https://wakatime.com/plugins/
+Description: Command line interface used by all WakaTime text editor plugins
+Filename: ./wakatime-cli_2.28.5-1_aarch64.deb
+Size: 5878448
+MD5sum: 4d4eb233eb7808135e737ec765075710
+SHA1: 086ddf19f5c19839ff598b76360ab34ef572349c
+SHA256: 8d4de84b79ed1d87e36511d4d48da90c646a64d1a6fdb7e88abf430884c85f1a
 
 Package: watchexec
 Architecture: aarch64
