@@ -1762,6 +1762,22 @@ MD5sum: 7d04478fefc11eee5e2c4c02ea649370
 SHA1: d7432e0f5210e2d40aca2389901e5e34af3160a4
 SHA256: 3ad62c925673157991340942e05d86b79f431f39e62b364bdecaa501649af3b8
 
+Package: python-yt-dlp
+Architecture: aarch64
+Installed-Size: 11976
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2026.12.12-2
+Homepage: https://github.com/yt-dlp/yt-dlp
+Depends: libc++, libexpat, openssl, python, python-brotli, python-pip, python-pycryptodomex
+Recommends: ffmpeg, yt-dlp-ejs
+Provides: yt-dlp
+Description: A youtube-dl fork with additional features and fixes
+Filename: ./python-yt-dlp_2026.12.12-2_aarch64.deb
+Size: 1751280
+MD5sum: 1e1485de0fda5367043360d3c45c0c4b
+SHA1: 379ba0df5e2acfe006b32469d58bf14b6d198639
+SHA256: 531e36dca6737ec5b3fb22f5c68f2261b8805522db5b253aca22c982601a66d2
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16760
