@@ -269,6 +269,19 @@ MD5sum: e6cd90b19adca232b4ded383c8bcd9fb
 SHA1: e5dc84999667e1d315c23581634d7e82a42ae35d
 SHA256: cf5c0dc357748ddc9798688fae958e27894c4458690637ccac09190996de8c94
 
+Package: glab-cli
+Architecture: aarch64
+Installed-Size: 59852
+Maintainer: @termux
+Version: 1.140.0-1
+Homepage: https://gitlab.com/gitlab-org/cli
+Description: A GitLab CLI tool bringing GitLab to your command line
+Filename: ./glab-cli_1.140.0-1_aarch64.deb
+Size: 14407428
+MD5sum: 5dbe0375ac76b2e47e0ca90d50a52d05
+SHA1: e2afce22357aab8f57b886b2343f240833ec73f2
+SHA256: 3e30fe5db1bc27c35d6531c17bddc473d014a7efe4b5803ac51f722b55f1448f
+
 Package: go-musicfox
 Architecture: aarch64
 Installed-Size: 38996
@@ -365,6 +378,21 @@ MD5sum: 212b00f11d908ebf3575d03f8af0603b
 SHA1: e4e1eed9b646060e2086ae9b3b17900affd4691e
 SHA256: 38585a8ce2ceeb262468d2c78265da5e6fa23f66cca8aeb0ac3136139e8ecfea
 
+Package: libandroid-stub
+Architecture: aarch64
+Installed-Size: 172
+Maintainer: @termux
+Version: 30-5
+Homepage: https://android.googlesource.com/platform/frameworks/base/+/main/native/android
+Conflicts: libandroid
+Replaces: libandroid
+Description: Stub libandroid.so for non-Android certified environment
+Filename: ./libandroid-stub_30-5_aarch64.deb
+Size: 27436
+MD5sum: 3663b680cc08cbe0c648d74a2278104d
+SHA1: 58b575fc317c36f99fca684dd687bf5e1b426e33
+SHA256: d149aada17287a1ea3b5d7586be2fbb8393c5620e9d92930ba2829586952791a
+
 Package: libcdr-static
 Architecture: aarch64
 Installed-Size: 2636
@@ -392,6 +420,20 @@ Size: 343920
 MD5sum: c3ef2f49cda27e7e415d41aa0bf647bf
 SHA1: ff98c08a9035d05f0244667431f794e79ea83d61
 SHA256: ff4da84b1dcaca5c5c37c11fcb733648c62786f516075ef43e67679cfad15980
+
+Package: libetebase
+Architecture: aarch64
+Installed-Size: 3756
+Maintainer: @termux
+Version: 0.6.0-1
+Homepage: https://github.com/etesync/libetebase
+Depends: libc++, libsodium, openssl
+Description: Etebase C library
+Filename: ./libetebase_0.6.0-1_aarch64.deb
+Size: 1020924
+MD5sum: 0dadc8c86034e8b9c1144707aac86391
+SHA1: a57c470891149a09b2c65b1e860fdd34e009f382
+SHA256: 526173727b406ca22a322bbcc1e5149126763fa3fa901cc6904363623163c6e3
 
 Package: libglvnd-dev
 Architecture: all
@@ -597,6 +639,19 @@ Size: 14838616
 MD5sum: b9369f636ac9056e55a58bff1d682de3
 SHA1: e986790ed37c395b9324f679b0d00786a4d8f81e
 SHA256: df103672baaf473d449b55320e3ceac26b1a445b7a2e657f9828e7164582387a
+
+Package: onefetch
+Architecture: aarch64
+Installed-Size: 10248
+Maintainer: @termux
+Version: 3.4.0-1
+Homepage: https://onefetch.dev/
+Description: A command-line Git information tool written in Rust
+Filename: ./onefetch_3.4.0-1_aarch64.deb
+Size: 4282704
+MD5sum: 1ce182184d3c695fb100e516eb61623f
+SHA1: 493a1c7f77e13d36f52a9e8c4128651fd8f8efad
+SHA256: 0b255b70e997f0a9ebfbf1051c0eb6059594cd3a9c6ab37903d8169bf9305e0d
 
 Package: openal-soft
 Architecture: aarch64
@@ -825,6 +880,19 @@ MD5sum: a0df6530d363e5af5b85242d68466976
 SHA1: bab27f3917fc5bcec937b46b5a5af291ee25c6b5
 SHA256: 813ee5bf81c18682c98c3a39da719301f76c5e78c20babf8c959b399a7bb48ed
 
+Package: tree-sitter-diff
+Architecture: aarch64
+Installed-Size: 148
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.2.0-1
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-diff
+Description: Diff grammar for tree-sitter
+Filename: ./tree-sitter-diff_0.2.0-1_aarch64.deb
+Size: 10152
+MD5sum: 23925cd3d6d53b46352b752b26aa1a05
+SHA1: b8a09006a12db06873cf3c571af31587888f9069
+SHA256: 7e4a3dd43c566350528768bb22e895796a894c56e3bb4409b6bcf73f7290f7f1
+
 Package: ty
 Architecture: aarch64
 Installed-Size: 31808
@@ -837,6 +905,20 @@ Size: 10207980
 MD5sum: 52f4f78862142ac0ba920c2ff0f34f65
 SHA1: 2deffc3b0ed757abbc22c235b8e5490d97168284
 SHA256: 34a10031ee254ed7bb05223ae9203d63f6a872384e982e42a03ffbf99fafed24
+
+Package: unrar
+Architecture: aarch64
+Installed-Size: 500
+Maintainer: @termux
+Version: 7.3.3-1
+Homepage: https://www.rarlab.com/
+Depends: libandroid-support, libc++
+Description: Tool for extracting files from .rar archives
+Filename: ./unrar_7.3.3-1_aarch64.deb
+Size: 173116
+MD5sum: db31ab0ad4cba7a28387a126b918337e
+SHA1: 754ebcc21f6a6d2278757c48b8de6a075533573b
+SHA256: 46a39b65e163958adf1e1548b422644de0116e4c499797dd8a6ad8e3698a0491
 
 Package: uv
 Architecture: aarch64
