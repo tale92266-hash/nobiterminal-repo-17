@@ -1692,6 +1692,20 @@ MD5sum: 2988d57eca100bd421afcb59d78c4521
 SHA1: d59efa4003ee58f70f7ed0f18cb46b397b49a017
 SHA256: 191898937c161b0da078f9e9effdf506372479c0508c6cbcdb4d6616c1c18013
 
+Package: pygobject
+Architecture: aarch64
+Installed-Size: 808
+Maintainer: @termux
+Version: 3.58.2-1
+Homepage: https://pygobject.gnome.org/
+Depends: glib, gobject-introspection, libcairo, libffi, pycairo, python
+Description: Python package which provides bindings for GObject based libraries
+Filename: ./pygobject_3.58.2-1_aarch64.deb
+Size: 153628
+MD5sum: bed53699fc7b336a276fef8f5302230a
+SHA1: 8f373236d471cf7a2ead583240001fc98c29d7f2
+SHA256: abd6355a5e2a193c939a2b7aa5c90bd9dc65a0a10814a388b0d30163dfd4d09f
+
 Package: python-ctranslate2
 Architecture: aarch64
 Installed-Size: 1648
