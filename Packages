@@ -945,6 +945,22 @@ MD5sum: b298689b1dbf42d74bd0a8df57ea13c6
 SHA1: 7b3932f48b791c2e847c3d37e91fc5d7c213218e
 SHA256: 426649280a8c6b7eea0ff8afc44ea6a4c654c7b31fc5ea9ba37fd49671c72b0d
 
+Package: libgrpc
+Architecture: aarch64
+Installed-Size: 30960
+Maintainer: @termux
+Version: 1.86.1-1
+Homepage: https://grpc.io/
+Breaks: libgrpc-dev
+Depends: abseil-cpp, c-ares, ca-certificates, libc++, libprotobuf, libre2, openssl, protobuf, zlib
+Replaces: libgrpc-dev
+Description: High performance, open source, general RPC framework that puts mobile and HTTP/2 first
+Filename: ./libgrpc_1.86.1-1_aarch64.deb
+Size: 5912660
+MD5sum: 1de7f2b9b1069a3405aeeacf7d92847b
+SHA1: 373d371106f6c65e003febf8bd96b593dbf3d5e4
+SHA256: d7e8312b0c7ac8e61d3e6195299321e839e5d1d847d2c18f05229aaa098d9861
+
 Package: librusty-v8
 Architecture: aarch64
 Installed-Size: 176640
