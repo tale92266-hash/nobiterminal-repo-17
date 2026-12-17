@@ -895,6 +895,20 @@ MD5sum: f87d22f92808f63e9275e9214d892d8a
 SHA1: e4b558df05827edb5a9d20774bfadc7d6faeb41d
 SHA256: 7c8c93734a11d919719d51d3538bf3347e9b060f54966cc3ac8bb753a8a1545f
 
+Package: gsasl
+Architecture: aarch64
+Installed-Size: 124
+Maintainer: @termux
+Version: 2.2.5-1
+Homepage: https://www.gnu.org/software/gsasl
+Depends: libgnutls, libiconv, readline, libgsasl (= 2.2.5-1)
+Description: GNU SASL library command line interface
+Filename: ./gsasl_2.2.5-1_aarch64.deb
+Size: 30012
+MD5sum: 5848e32e801f3d239dfaba22b6135fef
+SHA1: 33d9dfa910fd59ff0cbef2b1820ac970059b38f1
+SHA256: 87facdd2f1408f80d25c21e3eed60b4e23a1dee815915e280fcc3511746d4a50
+
 Package: hledger-ui
 Architecture: aarch64
 Installed-Size: 60796
@@ -1182,6 +1196,36 @@ Size: 5912660
 MD5sum: 1de7f2b9b1069a3405aeeacf7d92847b
 SHA1: 373d371106f6c65e003febf8bd96b593dbf3d5e4
 SHA256: d7e8312b0c7ac8e61d3e6195299321e839e5d1d847d2c18f05229aaa098d9861
+
+Package: libgsasl-static
+Architecture: aarch64
+Installed-Size: 468
+Maintainer: @termux
+Version: 2.2.5-1
+Homepage: https://www.gnu.org/software/gsasl
+Depends: libgsasl (= 2.2.5-1)
+Description: Static libraries for libgsasl
+Filename: ./libgsasl-static_2.2.5-1_aarch64.deb
+Size: 68808
+MD5sum: 6e7443acfbbd6d7b015a064d9af7571d
+SHA1: 6ceacd51d6e32e3ad2dd238e3bfee9066f817032
+SHA256: a71f3a4c957ba858c989f96c2ad2bf2a3ea1bf3915e458d49ab4e80d7300f169
+
+Package: libgsasl
+Architecture: aarch64
+Installed-Size: 644
+Maintainer: @termux
+Version: 2.2.5-1
+Homepage: https://www.gnu.org/software/gsasl
+Breaks: libgsasl-dev
+Depends: libidn
+Replaces: libgsasl-dev
+Description: GNU SASL library
+Filename: ./libgsasl_2.2.5-1_aarch64.deb
+Size: 135956
+MD5sum: f21767328aec80442f5ffbec431d7799
+SHA1: 80f7e03d8e1914a9e802deda00ae32e2e58a0575
+SHA256: b9acbdc55d1c22c2d9900f14ddbdaab3e2e937b6ee6aef8beec44208b6c195f5
 
 Package: librsvg
 Architecture: aarch64
