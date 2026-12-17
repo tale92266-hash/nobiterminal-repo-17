@@ -2107,6 +2107,20 @@ MD5sum: db31ab0ad4cba7a28387a126b918337e
 SHA1: 754ebcc21f6a6d2278757c48b8de6a075533573b
 SHA256: 46a39b65e163958adf1e1548b422644de0116e4c499797dd8a6ad8e3698a0491
 
+Package: upower
+Architecture: aarch64
+Installed-Size: 588
+Maintainer: @termux
+Version: 1.91.6-1
+Homepage: https://upower.freedesktop.org/
+Depends: glib, gobject-introspection, termux-api
+Description: Power management support for DeviceKit
+Filename: ./upower_1.91.6-1_aarch64.deb
+Size: 84240
+MD5sum: 07a4b3e77e6699a57879fe4892aab557
+SHA1: 7df8461f8d70c6ba0ed6942a5307d9a2adff4f89
+SHA256: 4211fc936ae55ab9c7872243936845f4fbebb4cca1a52c19ef995d74feacbfdf
+
 Package: uv
 Architecture: aarch64
 Installed-Size: 35988
