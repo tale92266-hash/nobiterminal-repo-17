@@ -937,6 +937,34 @@ MD5sum: edc907289972a9f1a9c7d102d8ac9c85
 SHA1: eaf80608e94971eb06f6585f98d28fd2bd0e2472
 SHA256: 0b77fc86ff2366d4b9e57f547126a3d0417665ca0e52307fffe3295725b14365
 
+Package: i2pd-static
+Architecture: aarch64
+Installed-Size: 36096
+Maintainer: @termux
+Version: 3.0.0-3
+Homepage: https://i2pd.website/
+Depends: i2pd (= 3.0.0-3)
+Description: Static libraries for i2pd
+Filename: ./i2pd-static_3.0.0-3_aarch64.deb
+Size: 2951624
+MD5sum: 2bd6e0fbe56758700ca79c9bc3831f17
+SHA1: 415f681d529b40ec2547b167ad66399747bd7a09
+SHA256: 30d7cf3e594e20d3d5dc5b9d3d3653d5825326d9fbe70679027b73ef113125d4
+
+Package: i2pd
+Architecture: aarch64
+Installed-Size: 7576
+Maintainer: @termux
+Version: 3.0.0-3
+Homepage: https://i2pd.website/
+Depends: boost, libc++, miniupnpc, openssl, zlib
+Description: A full-featured C++ implementation of the I2P router
+Filename: ./i2pd_3.0.0-3_aarch64.deb
+Size: 1597076
+MD5sum: 263bed7f0a8fe4d9d690b791864c6376
+SHA1: 25df61d519338245be0b41e4808acee8a8eb2a9b
+SHA256: c1cf14780a6bd7e5012b27944a5d4d530505ea942f7fefc7d56ca04ee90aad2e
+
 Package: inshellisense
 Architecture: aarch64
 Installed-Size: 89888
